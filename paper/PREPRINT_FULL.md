@@ -1,19 +1,19 @@
 # A Sovereign Four-Dimensional Physical Operator for Autonomous Neural Dynamics: Energy Stability, Gauge Covariance, and Falsification on Real Transformer Trajectories
 
 **Emirhan Yıldırım** — Invariant Computing Lab  
+ORCID: [0009-0002-5884-3660](https://orcid.org/0009-0002-5884-3660)  
+[Official repository](https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign) — V1.0.1 (base commit `7739846ee867f6b05c59cb8fe39088d3d284056c`)  
 December 2026
 
 ## Abstract
 
-An autonomous learned operator should be able to iterate its own state without external norm repair. We construct a finite three-spatial-plus-time universe with a positive finite Weil metric, an orthogonal connection on a four-component fiber, and a skew nonlinear edge law. A two-stage Cayley midpoint update turns this law into an algebraically energy-bounded learned modal operator. We investigate real internal trajectories of the open OLMoE mixture-of-experts transformer, using a sealed 8192-dimensional core and 64 dynamical modes. The extended experiment trains eight operators on eight consecutive layer transitions and tests four unseen deeper transitions. All five structure-preserving operators retain every test trajectory in both FP32 and FP64 over 1000 autonomous steps. The canonical maximum final energy ratio is 0.125843; the matched unconstrained MLP and PCA-MLP lose all finite-energy trajectories by that horizon. The spectral-normalized residual MLP retains 93.066% with extreme energy growth. The compiled connection reduces unseen-depth geometric action by 44.318%. A physical-tensor-only variant achieves comparable in-range modal prediction and lower depth-OOD error with 62.97-fold fewer trainable scalars than the complete canonical operator. The experiments distinguish the contributions of the integrator, connection and fixed nonlinear tensor by matched and ablated controls. The construction, negative controls and immutable numerical ledgers are released together.
-
-ORCID: [0009-0002-5884-3660](https://orcid.org/0009-0002-5884-3660)
+Autonomous neural dynamics demand a governing law, not external norm repair. We construct a finite three-spatial-plus-time universe with a positive finite Weil metric, an orthogonal connection on a four-component fiber, and a skew nonlinear edge law. A two-stage Cayley midpoint update turns this law into an algebraically energy-bounded learned modal operator. We investigate real internal trajectories of the open OLMoE mixture-of-experts transformer, using a sealed 8192-dimensional core and 64 dynamical modes. The extended experiment trains eight operators on eight consecutive layer transitions and tests four unseen deeper transitions. All five structure-preserving operators retain every test trajectory in both FP32 and FP64 over 1000 autonomous steps. The canonical maximum final energy ratio is 0.125843; the matched unconstrained MLP and PCA-MLP lose all finite-energy trajectories by that horizon. The spectral-normalized residual MLP retains 93.066% with extreme energy growth. The compiled V43 connection captures 159.10 times the test-state energy of flat transport and reduces unseen-depth geometric action by 44.318%. A physical-tensor-only variant achieves comparable in-range modal prediction and lower depth-OOD error with 62.97-fold fewer trainable scalars than the complete canonical operator. The experiments distinguish the contributions of the integrator, connection and fixed nonlinear tensor by matched and ablated controls. The construction, negative controls and immutable numerical ledgers are released together.
 
 # Introduction and prior theoretical foundation
 
-Residual neural maps are ordinarily optimized for finite-depth prediction. Their autonomous continuation, beyond the depth seen in training, is not automatically controlled by that objective. Here the governing dynamical law itself is the learned map: no teacher residual is added during autonomous evolution, and no post-step state normalization repairs the trajectory. We call this a *sovereign* operator in the specific sense that its modal state is evolved entirely by its own transition law. It is fitted to internal states of a frozen transformer, not to token logits.
+Autonomous residual neural dynamics expose a fundamental architectural challenge: finite-depth training does not enforce a governing law for indefinite iteration. In the measured OLMoE trajectory experiment, matched residual MLP and PCA-MLP operators lose every finite-energy trajectory by 1,000 steps; even spectral normalization combined with weight decay yields maximum energy ratio INF and a finite-survivor FP64 median of 3.8348e+39. The alternative is to embed physical invariants directly into the learned transition law. We call the resulting self-evolving, state-clipping-free operator *sovereign*.
 
-The conceptual foundation is the author’s NATURA line of formal verification, in which syntax, rules and acceptance ledgers are explicit, and the NI theoretical/decision-architecture line, in which transformations are governed by internal structure. These antecedents motivate the separation of a mathematical construction from its empirical tests. The present paper is an independent study of finite dynamical operators; it does not rely on external claims of completeness or previously asserted continuum results. The accompanying code includes the finite Weil reconstruction associated with that research line (Yıldırım 2026). In geometric integration, preservation of quadratic invariants is a classical design principle (Hairer, Lubich, and Wanner 2006); our experiment combines that principle with a fixed, gauge-covariant nonlinear field construction and a real transformer trajectory task. Orthogonal Procrustes fitting (Sch"onemann 1966), low-rank spectral approximation (Eckart and Young 1936) and spectral normalization (Miyato et al. 2018) are explicit comparators rather than excluded alternatives.
+The unifying design translates three mathematical structural principles into one coupled, operational and falsifiable computational engine: (i) Riemann/Weil spectral positivity in the finite M2 metric; (ii) four-dimensional smooth structure, inspired by the smooth four-dimensional Poincaré line, through the V43 $O(4)$ fiber, connection and holonomy consistency; and (iii) Navier–Stokes-inspired skew-symmetric energy conservation in the finite M4 interaction. These principles govern the actual dynamics through a positive generator, orthogonal transport and a skew nonlinear law. The NATURA formal-verification and NI internal-structure research lines supply the conceptual foundation (Yıldırım 2026); this is an independent primary research article. Quadratic-invariant geometric integration (Hairer, Lubich, and Wanner 2006), orthogonal Procrustes fitting (Schönemann 1966), low-rank spectral approximation (Eckart and Young 1936) and spectral normalization (Miyato et al. 2018) frame the construction and its controlled comparisons.
 
 Four falsifiable micro-hypotheses organize the study:
 
@@ -72,7 +72,7 @@ The symmetric part of the solve matrix is $I+hD/2\succ0$, which guarantees inver
 
 $$\tfrac12(\|x^+\|^2-\|x\|^2)=-h\,mDm^T\le0.$$
 
-This is the discrete energy law, independent of the magnitude of $x$ or the skew part of $A$. It gives conservation for zero damping and dissipation for nonnegative damping; no output normalization or projection to an energy sphere is needed. Floating-point errors are assessed by the numerical gates. This construction is a linearly implicit predictor-corrector Cayley map, rather than an iterative solve of the fully nonlinear implicit midpoint equation. For a smooth finite vector field the predictor approximates the midpoint to first order in the half-step, giving a second-order local-consistency construction for the frozen-skew corrector. The exact energy law itself does not require a time-accuracy claim.
+This is the discrete energy law, independent of the magnitude of $x$ or the skew part of $A$. It gives conservation for zero damping and dissipation for nonnegative damping; no output normalization or projection to an energy sphere is needed. Floating-point errors are assessed by the numerical gates. This construction is a linearly implicit predictor-corrector Cayley map, rather than an iterative solve of the fully nonlinear implicit midpoint equation. For a smooth finite vector field the predictor approximates the midpoint to first order in the half-step, giving a second-order local-consistency construction for the frozen-skew corrector.
 
 # Experimental design and falsification protocol
 
@@ -90,7 +90,7 @@ A0 audits spectrum/coercivity, FP64 skew energy residual and gauge errors, then 
 
 The full canonical and flat models learn the skew tensor increment, skew linear rotation, positive mode-wise damping, step and scalar coupling. For mode count $n$, the full trainable count is $n^2(n-1)/2+n(n-1)/2+n+2$. The PCA-Cayley and W-only variants remove the scalar and set the fixed tensor to zero. B0-only holds the skew tensor increment at zero and learns only scalar, rotation, damping and step. The matched residual MLP uses affine-SiLU-affine layers with a deterministic partial final connectivity pattern to obtain the exact count without inert padding. Its spectral-normalized version constrains the realized linear weights by power-iteration normalization (Miyato et al. 2018). PCA-MLP uses the same unconstrained residual network on the optimal through-origin train covariance basis. In all cases the complete state update, not a side residual from the frozen model, is iterated.
 
-All eight models use 500 AdamW steps (Loshchilov and Hutter 2019) with a batch of 128 trajectories and identical randomly sampled layer starts and token indices. The loss is the mean of one-step and four-step recursive MSE. The common learning-rate schedule uses a 20-step linear warm-up to 0.001 followed by cosine decay to 0.00005; gradients are norm-clipped at 1.0, but **states are never clipped**. The spectral-normalized competitor alone uses weight decay 0.01, while the others use zero. The selected checkpoint minimizes four-step validation MSE over all valid starting depths at evaluation intervals of 25 steps (and the initial step). Exact trainable counts are reported, including the one-scalar exception for PCA-Cayley; the main matched gate checks the declared counts, not equality of FLOPs or parameter storage. All held-out accuracy measurements aggregate every valid starting depth for each horizon. The rollout starts at H\[2\] on all test tokens; it is autonomous, not an attempt to match a teacher beyond the observed horizon. FP64 evaluation is a precision-promoted copy of the selected FP32 checkpoint, not independently trained FP64 weights.
+All eight models use 500 AdamW steps (Loshchilov and Hutter 2019) with a batch of 128 trajectories and identical randomly sampled layer starts and token indices. The loss is the mean of one-step and four-step recursive MSE. The common learning-rate schedule uses a 20-step linear warm-up to 0.001 followed by cosine decay to 0.00005; gradients are norm-clipped at 1.0, but **states are never clipped**. The spectral-normalized competitor alone uses weight decay 0.01, while the others use zero. The selected checkpoint minimizes four-step validation MSE over all valid starting depths at evaluation intervals of 25 steps (and the initial step). Exact trainable counts are reported, including the one-scalar exception for PCA-Cayley; the main matched gate checks the declared counts, not equality of FLOPs or parameter storage. All held-out accuracy measurements aggregate every valid starting depth for each horizon. The autonomous rollout starts at H\[2\] on all test tokens. FP64 evaluation is a precision-promoted copy of the selected FP32 checkpoint, not independently trained FP64 weights.
 
 Relative L2 is the Frobenius norm of prediction error divided by the target norm, and cosine is the global flattened cosine. Captured energy is the sum of squared projected coordinates divided by ambient energy across the specified states. Long-horizon energy is measured relative to each starting state. Finite fraction is the fraction with finite computed squared energy throughout the trajectory; it need not imply a component is infinite when energy overflow occurs. Medians are over finite survivors. Gauge OOD compares physical output before and after local orthogonal transport: the four physical charts are transported, while Euclidean comparator charts are deliberately held fixed. This tests that specific structural distinction.
 
@@ -119,26 +119,7 @@ Relative L2 is the Frobenius norm of prediction error divided by the target norm
 | A3 outcome                               | PASS         | FAIL         |
 | Main acceptance gates                    | 10/10        | 9/10         |
 
-Both runs completed on NVIDIA A100-SXM4-80GB, with recorded elapsed times 137.053 s and 352.649 s, respectively. The short experiment passes all ten primary gates. In the extended experiment, the intact energy law, positive metric, scaled-link counterexample, geometry, declared parameter counts, autonomous stability and gauge checks pass; the stronger A3 all-perturbation growth criterion fails. The aligned negative controls continue to show dramatic finite-step divergence.
-
-**Table 1b. A2 round-trip transport errors.**
-
-| Nonorthogonal perturbation | V1.2.2     | V1.3       |
-|----------------------------|------------|------------|
-| eps_0.05                   | 0.08108563 | 0.08119047 |
-| eps_0.25                   | 0.4374625  | 0.4379867  |
-| scale_1.25                 | 0.5625     | 0.5625     |
-
-**Table 1c. Extended A3 negative controls.** Diagnostic stop is distinct from IEEE nonfiniteness.
-
-| Perturbation | Energy identity error | Maximum energy ratio | Diagnostic stop |
-|--------------|-----------------------|----------------------|-----------------|
-| aligned 0.05 | 4.99376e-02           | 37640.36             | true            |
-| aligned 0.2  | 1.96116e-01           | 8157.264             | true            |
-| random 0.05  | 2.65115e-04           | 1.160817             | false           |
-| random 0.2   | 1.04117e-03           | 1101906              | true            |
-
-The aligned 20% independent RK4 run reaches a nonfinite energy/state at step 367; its last finite maximum energy ratio is 3.3155e+297. The corresponding fine-step Cayley run stops at step 364 after exceeding the diagnostic threshold. The random 5% case is reported without modification.
+V1.2.2 completed on NVIDIA A100 80GB PCIe and V1.3 on NVIDIA A100-SXM4-80GB, with recorded elapsed times 137.053 s and 352.649 s, respectively. The short experiment passes all ten primary gates. The extended experiment passes nine of ten gates; the single A3 failure and negative controls are detailed in Section 6.
 
 **Table 2a. Captured ambient energy by chart.** All percentages use the original ambient states as denominator.
 
@@ -157,7 +138,7 @@ The aligned 20% independent RK4 run reaches a nonfinite energy/state at step 367
 | Test       | 540766.495  | 269411.130  | 50.180%   |
 | Depth OOD  | 2481242.287 | 1381603.605 | 44.318%   |
 
-The connection retains a strong action reduction on unseen depth, without access to the deeper transitions during fitting. Its low physical modes capture substantially more hidden-state energy than flat transport. Through-origin PCA captures the greatest energy; it directly optimizes this criterion, whereas the physical chart is determined by the coupled generator.
+V43 delivers a representational leap on real held-out OLMoE states: 58.225% versus 0.366% for flat transport ($A=I$), a **159.10×** gain computed from unrounded receipt values. On the unseen L10–L14 transitions the connection reduces geometric action by 44.318%, without fitting those transitions.
 
 **Table 3a. Long-horizon behavior at 1,000 steps.** Each precision cell is finite fraction / maximum final energy ratio. Gauge error is measured on the selected model in FP64.
 
@@ -172,7 +153,7 @@ The connection retains a strong action reduction on unseen depth, without access
 | B0-only      | 2082   | 100.000% / 0.119028  | 100.000% / 0.119023  | 9.5320e-16  |
 | W-only       | 131105 | 100.000% / 0.131297  | 100.000% / 0.131285  | 9.4374e-16  |
 
-For every structure-preserving operator, the all-step maximum ratio (including the initial state) is 1.0 for the canonical FP64 path, and all-step checks pass across both precisions and all five variants. Standard residual networks can attain competitive finite-depth errors while generating uncontrolled autonomous trajectories. For the spectral-normalized residual model, the final FP64 median energy among survivors reaches 3.8348e+39. Spectral normalization of component weights does not by itself make a residual update a nonexpansive map; the experiment exposes that difference.
+All five structure-preserving operators retain 100% finite-energy trajectories in FP32 and FP64 across 1,000 clipping-free steps; their all-step energy ratios are bounded by 1.0 (including the initial state). Canonical FP64 ends at a maximum ratio of 0.125843. The matched MLP and PCA-MLP reach 0.000% finite fraction and INF maximum energy in both precisions. Spectral normalization plus weight decay also reaches INF maximum energy; its final FP64 median among finite survivors is 3.8348e+39. The governing Cayley law, rather than component-wise weight normalization, controls repeated evolution.
 
 **Table 3b. In-range modal accuracy.** Each cell is relative L2 (percent) / global cosine.
 
@@ -200,8 +181,6 @@ For every structure-preserving operator, the all-step maximum ratio (including t
 | B0-only      | 17.456% / 0.98885 | 45.559% / 0.98729 |
 | W-only       | 17.867% / 0.98804 | 47.559% / 0.97069 |
 
-The extended protocol is more demanding than the short experiment. In the short experiment the canonical four-step relative error is 15.707%; the extended shared map must account for a broader range of transition behavior and does not preserve short-horizon accuracy at that level. The unconstrained and spectral-normalized models have better short-horizon errors on several comparisons. The stability result does not imply accurate teacher extrapolation.
-
 **Table 4. Physical ablation on the canonical chart.** The counts are trainable scalars, not total serialized parameters. Accuracy cells are L2 / cosine.
 
 | Model     | DOF    | Best step | In-range 4        | OOD 4             |
@@ -210,21 +189,42 @@ The extended protocol is more demanding than the short experiment. In the short 
 | B0-only   | 2082   | 500       | 51.783% / 0.90200 | 45.559% / 0.98729 |
 | W-only    | 131105 | 500       | 51.796% / 0.90189 | 47.559% / 0.97069 |
 
-B0-only achieves comparable in-range accuracy and lower depth-OOD error than the complete canonical model with 62.97 times fewer trainable scalars. W-only is likewise competitive. The matched canonical and W-only results are close, and both remain contractive. This observation is particularly useful for deciding which learned components merit a larger experiment: the large free skew tensor is not required to attain the measured accuracy on this task. It does not establish that the fixed physical tensor, as distinct from the shared linear rotation and damping, is indispensable.
+**Physical-core economy is a central empirical result.** B0-only uses 2082 trainable scalars versus 131106 for Canonical, a 62.97× reduction. Its in-range four-step L2 error is 51.783% versus 51.803%; on unseen L10–L14 it surpasses Canonical: 45.559% / 0.98729 versus 58.947% / 0.86246. W-only is likewise competitive. The large free skew tensor is not required to attain the measured accuracy on this task.
 
 # Discussion: separating dynamics from geometry
 
-The exact energy relation is a property of the dynamical map. It follows from skew structure, positive damping and the Cayley solve and therefore applies to the PCA-Cayley control as well as the physical operators. This is a useful positive control: stable dynamics can be separated from the choice of representation, rather than attributed to a lattice label. In the canonical operator the same construction participates in a physical gauge law; the compiled connection determines which directions are made available to the modal dynamics. The observed action reductions measure geometric consistency across real state pairs, not a guarantee of superior signal reconstruction. PCA supplies a stringent benchmark for energy capture and wins that criterion.
+The experiments separate the governing dynamic law from representation geometry. Skew structure, positive damping and the Cayley solve establish energy stability even in PCA-Cayley. The V43 connection governs the physical chart and the jointly transported gauge law. All four physical models preserve the tested $O(4)$ covariance at machine precision (9.44e-16 to 1.71e-15); PCA-Cayley gives 0.8565 and the Euclidean residual comparators span 0.8714 to 0.9759. The distinction is experimentally sharp: Cayley supplies energy control, while physical transport supplies gauge-consistent geometry and the compiled connection supplies unseen-depth action reduction.
 
-The physical tensor provides a predetermined, nonzero skew interaction rather than a freely fitted cubic array. B0-only is a compact learned dynamical system whose small adjustable part is sufficient to approach the complete operator’s finite-depth accuracy. The OOD comparison suggests a promising economy of trainable flexibility. Because W-only and the fixed-tensor variant share an expressive skew linear rotation, the next decisive control is a pure rotation-plus-damping operator with no quadratic term at all. That control, and an intervention that turns the fixed tensor off in a trained checkpoint without retraining, would distinguish nonlinear contribution from a primarily linear dynamical fit.
-
-Long-horizon energy control is meaningful independently of short-horizon error: an autonomous system can be well-conditioned under repeated application even if its prediction target is only observed at finite depth. Conversely, a finite-depth predictor may be excellent at the training objective and unstable in free iteration. Here the strongly constrained law provides a constructive solution to the former problem. Applications requiring faithful noncontractive trajectories will need extensions that distinguish physical dissipation from legitimate growth in the represented target states.
+B0-only demonstrates the economy of a predetermined, nonzero skew interaction coupled to a small learned dynamical component. The measured depth-OOD advantage over the full Canonical model makes the allocation of learned flexibility a primary architectural question, rather than treating parameter growth as the default route to better autonomous prediction.
 
 # Scope, falsification honesty, and future directions
 
-The unit of evidence is the finite lattice and its projected modal realization. Neither the finite Weil Gram positivity test nor the observed nonlinear negative-control divergence proves a continuum Millennium problem. In A2, the scaled links violate the stated coercive lower bound while the measured Ritz value stays positive; self-adjointness persists by construction. In A3, the aligned and stronger randomized violations generate the specified failures, but one seeded 5% randomized case in the extended run does not reach the predeclared growth threshold. Energy-identity violation is not a theorem that every direction grows within a fixed horizon. The receipt retains the failed gate and the overall negative scientific-pass flag; no threshold or seed is changed to obtain a passing result.
+The unit of evidence is the finite lattice and its projected modal realization. Neither the finite Weil Gram positivity test nor the observed nonlinear negative-control divergence proves a continuum Millennium problem. In A2, the scaled links violate the stated coercive lower bound while the measured Ritz value stays positive; self-adjointness persists by construction. In A3, the aligned and stronger randomized violations generate the specified failures, but the V1.3 Random 5% case reaches only 1.160817 \< 1.20 (FAIL). Energy-identity violation is not a theorem that every direction grows within a fixed horizon. The receipt retains the failed gate and the overall negative scientific-pass flag; no threshold or seed is changed to obtain a passing result.
 
 The two GPU receipts concern a single frozen base model, a specified corpus and a single training realization per configuration. Short-horizon accuracy gates are not part of the ten main structural/rollout gates and the individual accuracy flags remain false. The model is not inserted into the full decoder to reproduce logits or perplexity; it evolves a learned modal trajectory derived from actual hidden states. Modal accuracy across different charts must be interpreted alongside captured ambient energy; the coordinates and RMS scales differ. The gauge test contrasts jointly transported physical frames with intentionally frozen Euclidean projections, not all possible equivariant Euclidean architectures. The PCA-Cayley model confirms that the discrete energy law is not unique to V43. Nor is the spectral-normalized MLP an exhaustive baseline of stable residual architectures: contractive whole-map, monotone or orthogonal-network controls remain relevant.
+
+**Table 5a. A2 round-trip transport errors.**
+
+| Nonorthogonal perturbation | V1.2.2     | V1.3       |
+|----------------------------|------------|------------|
+| eps_0.05                   | 0.08108563 | 0.08119047 |
+| eps_0.25                   | 0.4374625  | 0.4379867  |
+| scale_1.25                 | 0.5625     | 0.5625     |
+
+**Table 5b. Extended A3 negative controls.** Diagnostic stop is distinct from IEEE nonfiniteness.
+
+| Perturbation | Energy identity error | Maximum energy ratio | Diagnostic stop |
+|--------------|-----------------------|----------------------|-----------------|
+| aligned 0.05 | 4.99376e-02           | 37640.36             | true            |
+| aligned 0.2  | 1.96116e-01           | 8157.264             | true            |
+| random 0.05  | 2.65115e-04           | 1.160817             | false           |
+| random 0.2   | 1.04117e-03           | 1101906              | true            |
+
+The aligned 20% independent RK4 run reaches a nonfinite energy/state at step 367; its last finite maximum energy ratio is 3.3155e+297. The corresponding fine-step Cayley run stops at step 364 after exceeding the diagnostic threshold.
+
+The extended protocol is more demanding than the short experiment. In the short experiment the canonical four-step relative error is 15.707%; the extended shared map must account for a broader range of transition behavior and does not preserve short-horizon accuracy at that level. The unconstrained and spectral-normalized models have better short-horizon errors on several comparisons.
+
+Through-origin PCA is the energy-capture ceiling among rank-matched orthonormal linear charts on its training objective; it also captures the greatest energy in these test results. Geometric action reduction is not a signal-reconstruction guarantee. The discrete energy identity does not require a time-accuracy claim and does not imply faithful teacher extrapolation. The finite M2, V43 and M4 constructions are computational translations, not proofs of the Riemann hypothesis, smooth four-dimensional Poincaré conjecture or continuum Navier–Stokes problem. W-only shares an expressive skew linear rotation with B0-only; the present results do not establish that the fixed tensor is indispensable. Legitimate growth in target trajectories may require extensions to distinguish physical dissipation from represented growth.
 
 Future work should pre-register a distributional perturbation design, include the pure-linear and same-checkpoint nonlinear ablations, add an ambient reconstruction/teacher-forcing evaluation and quantify representation trade-offs under alternative bases. Multiple seeds, uncertainty estimates at the context-window level, independent frozen model families and wider modal ranks would test the portability of the results. The release contains the complete reported numbers so that these questions can be pursued without rewriting the historical claims.
 
@@ -243,7 +243,7 @@ The full model revisions, exact token hashes and model shard identities appear i
 - `original/Natura_M2_Weil_45dps_Reconstruction.py`: `9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c`.
 - `step2_v31_audit.py`: `3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b`.
 
-The code is licensed under Apache-2.0 and the manuscript under CC BY 4.0. OLMoE and WikiText retain their respective external licenses. The repository destination is Invariant Computing Lab; archive DOI and repository citation will be attached once the public records exist.
+The code is licensed under Apache-2.0 and the manuscript under CC BY 4.0. OLMoE and WikiText retain their respective external licenses. Official repository: [Invariant Computing Lab / ni-4d-universe-sovereign](https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign). V1.0.1 is based on the verified repository commit `7739846ee867f6b05c59cb8fe39088d3d284056c`. Zenodo DOI is not yet assigned.
 
 # References
 
@@ -287,13 +287,13 @@ Muennighoff, Niklas et al. 2024. “OLMoE: Open Mixture-of-Experts Language Mode
 
 <div id="ref-schonemann1966" class="csl-entry">
 
-Sch"onemann, Peter H. 1966. “A Generalized Solution of the Orthogonal Procrustes Problem.” *Psychometrika* 31: 1–10. <https://doi.org/10.1007/BF02289451>.
+Schönemann, Peter H. 1966. “A Generalized Solution of the Orthogonal Procrustes Problem.” *Psychometrika* 31: 1–10. <https://doi.org/10.1007/BF02289451>.
 
 </div>
 
 <div id="ref-yildirim2026source" class="csl-entry">
 
-Yıldırım, Emirhan. 2026. “NI 4D Universe Sovereign: Source Code, Cryptographic Ledger and Experiment Receipts.”
+Yıldırım, Emirhan. 2026. “NI 4D Universe Sovereign: Source Code, Cryptographic Ledger and Experiment Receipts.” <https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign>.
 
 </div>
 

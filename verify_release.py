@@ -38,6 +38,14 @@ def verify():
       p=ROOT/parent/name
       if p.is_file():require(sha(p)==expected,'relocated source mismatch: '+str(p))
    print(f'PASS: {archive.name} ({len(old)} original entries)')
+ receipt_locks={
+  'NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json':'4c7338cac454394738ea45b42e808edb22aab22946b0676c1d7665f193b5bc61',
+  'NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json':'8d036d7fbabdc21e67027aecba36008ea85ae6183d0cf58cb224194d2f238197'}
+ for name,expected in receipt_locks.items():require(sha(ROOT/'receipts'/name)==expected,name+' immutable receipt lock failed')
+ print('PASS: 2 immutable GPU receipt locks')
+ fresh=json.loads((ROOT/'receipts/V1_0_1_CPU_BUILD_RECEIPT.json').read_text())
+ require(fresh['status']=='PASS' and fresh['dim']==256 and fresh['device']=='cpu' and len(fresh['checks'])==6 and all(fresh['checks'].values()) and fresh['source_hashes_before']==LOCKS==fresh['source_hashes_after'] and sha(ROOT/'fixtures/V1_0_1_CPU_STATE.safetensors')==fresh['state_sha256'],'V1.0.1 CPU build evidence')
+ print('PASS: V1.0.1 CPU build 6/6')
  for filename,gates in [('NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json',10),('NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json',9)]:
   r=json.loads((ROOT/'receipts'/filename).read_text());require(sum(r['gates'].values())==gates and len(r['gates'])==10 and r['status']=='COMPLETED',filename+' gates');require(r['sealed_state']['sha256']=='b5c347e4f814077918f5c65467327fbd5e755c55b1adafc4a058474f5c692e65' and r['sealed_state_rehash_verified'] and r['source_rehash_verified'],filename+' seal')
  build=json.loads((ROOT/'receipts/LOCAL_FROM_SCRATCH_BUILD_RECEIPT.json').read_text());require(build['status']=='PASS' and all(build['checks'].values()) and build['recomputed_spectrum'] and sha(ROOT/'fixtures/REBUILT_CPU_STATE.safetensors')==build['state_sha256'],'fresh state evidence')

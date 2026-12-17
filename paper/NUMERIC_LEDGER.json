@@ -1698,6 +1698,21 @@
   },
   {
     "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/test",
+      "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/test"
+    ],
+    "raw": [
+      0.5822477789383821,
+      0.0036595308891345583
+    ],
+    "operation": "ratio",
+    "value": 159.10448540470654,
+    "format": ".2f",
+    "rendered": "159.10"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
     "json_pointer": "/sealed_state/dim",
     "raw": 8192,
     "format": "d",
@@ -1745,6 +1760,20 @@
     "value": 44.31806950516336,
     "format": ".3f",
     "rendered": "44.318"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/median_energy_ratio",
+    "raw": 3.8347755523990926e+39,
+    "format": ".4e",
+    "rendered": "3.8348e+39"
   },
   {
     "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
@@ -1818,6 +1847,20 @@
   },
   {
     "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/gpu",
+    "raw": "NVIDIA A100 80GB PCIe",
+    "format": ".6g",
+    "rendered": "NVIDIA A100 80GB PCIe"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/gpu",
+    "raw": "NVIDIA A100-SXM4-80GB",
+    "format": ".6g",
+    "rendered": "NVIDIA A100-SXM4-80GB"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
     "json_pointer": "/elapsed_seconds",
     "raw": 137.05313723700002,
     "format": ".3f",
@@ -1829,6 +1872,154 @@
     "raw": 352.649198511,
     "format": ".3f",
     "rendered": "352.649"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/test",
+    "raw": 0.5822477789383821,
+    "format": "pct",
+    "rendered": "58.225%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/test",
+    "raw": 0.0036595308891345583,
+    "format": "pct",
+    "rendered": "0.366%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_ood/holdout_Q_identity",
+      "/geometry_ood/holdout_Q_compiled"
+    ],
+    "raw": [
+      2481242.2866270705,
+      1381603.6054481808
+    ],
+    "operation": "improvement_pct",
+    "value": 44.31806950516336,
+    "format": ".3f",
+    "rendered": "44.318"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/all_steps_fp64/all_steps_max_ratio",
+    "raw": 1.0,
+    "format": ".1f",
+    "rendered": "1.0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.12584259047468377,
+    "format": ".6f",
+    "rendered": "0.125843"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/median_energy_ratio",
+    "raw": 3.8347755523990926e+39,
+    "format": ".4e",
+    "rendered": "3.8348e+39"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/dof",
+    "raw": 2082,
+    "format": "d",
+    "rendered": "2082"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/four_step/relative_l2",
+    "raw": 0.5178281635211996,
+    "format": "pct",
+    "rendered": "51.783%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/relative_l2",
+    "raw": 0.5180280571945297,
+    "format": "pct",
+    "rendered": "51.803%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.4555909074166319,
+    "format": "pct",
+    "rendered": "45.559%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9872941882184357,
+    "format": ".5f",
+    "rendered": "0.98729"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.5894650678735537,
+    "format": "pct",
+    "rendered": "58.947%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.8624635710772248,
+    "format": ".5f",
+    "rendered": "0.86246"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/gauge_ood_relative_error",
+    "raw": 9.437432395080096e-16,
+    "format": ".3g",
+    "rendered": "9.44e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/gauge_ood_relative_error",
+    "raw": 1.7142128630231021e-15,
+    "format": ".3g",
+    "rendered": "1.71e-15"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/gauge_ood_relative_error",
+    "raw": 0.8565372694466765,
+    "format": ".4f",
+    "rendered": "0.8565"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/gauge_ood_relative_error",
+    "raw": 0.8714238109886925,
+    "format": ".4f",
+    "rendered": "0.8714"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/gauge_ood_relative_error",
+    "raw": 0.9758855052723279,
+    "format": ".4f",
+    "rendered": "0.9759"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/rollout/max_energy_ratio",
+    "raw": 1.1608167071488844,
+    "format": ".6f",
+    "rendered": "1.160817"
   },
   {
     "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
@@ -1850,20 +2041,6 @@
     "raw": 364,
     "format": "d",
     "rendered": "364"
-  },
-  {
-    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
-    "json_pointer": "/section_B/models/sovereign_4d_canonical/all_steps_fp64/all_steps_max_ratio",
-    "raw": 1.0,
-    "format": ".1f",
-    "rendered": "1.0"
-  },
-  {
-    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
-    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/median_energy_ratio",
-    "raw": 3.8347755523990926e+39,
-    "format": ".4e",
-    "rendered": "3.8348e+39"
   },
   {
     "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",

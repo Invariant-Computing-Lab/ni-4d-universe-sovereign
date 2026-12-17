@@ -1,4 +1,4 @@
-# NI 4D Universe Sovereign
+# NI 4D Universe Sovereign — V1.0.1
 
 **A Sovereign Four-Dimensional Physical Operator for Autonomous Neural Dynamics**
 
@@ -74,4 +74,8 @@ latexmk -pdf main.tex
 
 ## License and citation
 
-Code: Apache-2.0 (see LICENSE). Manuscript and original tables: CC BY 4.0 (see LICENSE-PAPER.txt). External model and dataset assets retain their own licenses. Cite using `CITATION.cff`; use the actual public repository URL and release commit once created. The intended repository is `Invariant-Computing-Lab/ni-4d-universe-sovereign`. Zenodo and OSF metadata are provided for deposit after the repository is live. No deposit has been submitted by release preparation.
+Code: Apache-2.0 (see LICENSE). Manuscript and original tables: CC BY 4.0 (see LICENSE-PAPER.txt). External model and dataset assets retain their own licenses. Cite using `CITATION.cff`; Official repository: https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign. V1.0.1 revision base commit: `7739846ee867f6b05c59cb8fe39088d3d284056c`. The package is prepared for Zenodo and OSF deposit; no DOI is assigned. No deposit has been submitted by release preparation.
+
+## V1.0.1 verification
+
+Editorial and metadata revision only; no new GPU experiment. See `receipts/V1_0_1_CPU_BUILD_RECEIPT.json` and `fixtures/V1_0_1_CPU_STATE.safetensors` for the fresh 256-dimensional CPU build. Its distinct bytes are not the historical 8192-dimensional seal. The repository commit recorded above is the verified upstream base, not a self-referential release commit.

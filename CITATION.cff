@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite the research article and the exact release."
+message: "If you use this software, please cite the research article and the exact release. V1.0.1 upstream base commit: 7739846ee867f6b05c59cb8fe39088d3d284056c."
 title: "NI 4D Universe Sovereign"
 type: software
 authors:
@@ -7,7 +7,8 @@ authors:
     given-names: Emirhan
     affiliation: "Invariant Computing Lab"
     orcid: "https://orcid.org/0009-0002-5884-3660"
-version: 1.0.0
+version: 1.0.1
+repository-code: "https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign"
 license: Apache-2.0
 preferred-citation:
   type: unpublished
@@ -17,3 +18,4 @@ preferred-citation:
       given-names: Emirhan
       orcid: "https://orcid.org/0009-0002-5884-3660"
   year: 2026
+  url: "https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign"
