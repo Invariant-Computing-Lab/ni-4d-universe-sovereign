@@ -20,5 +20,8 @@
   "license": "CC BY 4.0 (manuscript); Apache-2.0 (code)",
   "version": "1.0.1",
   "repository_url": "https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign",
-  "repository_base_commit": "7739846ee867f6b05c59cb8fe39088d3d284056c"
+  "repository_base_commit": "7739846ee867f6b05c59cb8fe39088d3d284056c",
+  "zenodo_doi": "10.5281/zenodo.25344439",
+  "zenodo_url": "https://doi.org/10.5281/zenodo.25344439",
+  "repository_release_commit": "bc6f74d6a5290024399be1c5a44e7adf06681903"
 }

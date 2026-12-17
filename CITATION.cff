@@ -11,11 +11,12 @@ version: 1.0.1
 repository-code: "https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign"
 license: Apache-2.0
 preferred-citation:
-  type: unpublished
+  type: article
   title: "A Sovereign Four-Dimensional Physical Operator for Autonomous Neural Dynamics: Energy Stability, Gauge Covariance, and Falsification on Real Transformer Trajectories"
   authors:
     - family-names: "Yıldırım"
       given-names: Emirhan
       orcid: "https://orcid.org/0009-0002-5884-3660"
   year: 2026
-  url: "https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign"
+  doi: "10.5281/zenodo.25344439"
+  url: "https://doi.org/10.5281/zenodo.25344439"

@@ -12,8 +12,8 @@
       "bytes": 102
     },
     "CITATION.cff": {
-      "sha256": "0818892ff9e4522ab962f6b0993bcedf6b3e28fa801e0164fc50c07d23a9b371",
-      "bytes": 946
+      "sha256": "0d951d7136ec67a5ce7bb3170133779cf9cbea7f5b0592aa6709805fb12cc28d",
+      "bytes": 947
     },
     "LICENSE": {
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
@@ -28,20 +28,20 @@
       "bytes": 521
     },
     "OSF_METADATA.json": {
-      "sha256": "23d57456efaab582919064d1e21be8674efbce7b38f0f531c9b61bf45589dc78",
-      "bytes": 2480
+      "sha256": "9253da1ae9f13385cad54e458b64bed43b75eb75320481541759e2205721d2b5",
+      "bytes": 2657
     },
     "PUBLISH_TO_LAB.ps1": {
       "sha256": "da1f4da5cf186967e7f5f5f30aeb4a155f2b12f55ca3d9e4ca931231533925ec",
       "bytes": 1929
     },
     "README.md": {
-      "sha256": "afff17be6bff6f828e8304c622255c173f9553da87e3775839f6bd98d6a0d838",
-      "bytes": 8351
+      "sha256": "8b094081ce94857390f695e08ce9bc151f0c07b78ac3f6bfc27fb102e20c6eb0",
+      "bytes": 8790
     },
     "ZENODO_METADATA.json": {
-      "sha256": "d52aa7e96500c7643529abd56cfbc5998441dc5986598a9ff8689a7318357684",
-      "bytes": 2814
+      "sha256": "d8d3e654a78542c101a2b63732b24149c807ac396806be6e71c039b0d2b6c6f7",
+      "bytes": 3226
     },
     "build_universe_from_scratch.py": {
       "sha256": "5fbe643665543c26feb546f1aa7d4506e4f6f002bfba34d91d0af41e0a7cfa88",

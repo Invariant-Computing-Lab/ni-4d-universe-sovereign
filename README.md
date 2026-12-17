@@ -6,6 +6,12 @@ Emirhan Yıldırım · Invariant Computing Lab · [ORCID 0009-0002-5884-3660](ht
 
 An energy-controlled learned dynamical operator constructed from a finite Weil metric, orthogonal lattice connection and skew nonlinear field law. The autonomous transition is the model itself: a Cayley midpoint solve advances its modal state without clipping or spherical retraction. The experiments fit a 64-mode operator to real hidden trajectories of the frozen OLMoE transformer (not its logits or weights).
 
+## Published preprint
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25344439.svg)](https://doi.org/10.5281/zenodo.25344439)
+
+**Zenodo DOI:** [10.5281/zenodo.25344439](https://doi.org/10.5281/zenodo.25344439). The published preprint corresponds to the [V1.0.1 release commit](https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign/commit/bc6f74d6a5290024399be1c5a44e7adf06681903).
+
 ## Results and evidence
 
 - V1.2.2: 10/10 experimental gates on A100; V1.3: 9/10 under the expanded eight-model, eight-transition plus four unseen-transition protocol.
@@ -70,11 +76,11 @@ cd paper
 latexmk -pdf main.tex
 ```
 
-`main.tex` includes the rendered bibliography and can be compiled independently. `references.bib` is provided as the bibliographic source. The arXiv source archive contains the compiled-source inputs. No DOI or arXiv identifier has been assigned by this package.
+`main.tex` includes the rendered bibliography and can be compiled independently. `references.bib` is provided as the bibliographic source. The arXiv source archive contains the compiled-source inputs. The preprint is published on Zenodo at https://doi.org/10.5281/zenodo.25344439. No arXiv identifier is recorded.
 
 ## License and citation
 
-Code: Apache-2.0 (see LICENSE). Manuscript and original tables: CC BY 4.0 (see LICENSE-PAPER.txt). External model and dataset assets retain their own licenses. Cite using `CITATION.cff`; Official repository: https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign. V1.0.1 revision base commit: `7739846ee867f6b05c59cb8fe39088d3d284056c`. The package is prepared for Zenodo and OSF deposit; no DOI is assigned. No deposit has been submitted by release preparation.
+Code: Apache-2.0 (see LICENSE). Manuscript and original tables: CC BY 4.0 (see LICENSE-PAPER.txt). External model and dataset assets retain their own licenses. Cite using `CITATION.cff`; Official repository: https://github.com/Invariant-Computing-Lab/ni-4d-universe-sovereign. V1.0.1 revision base commit: `7739846ee867f6b05c59cb8fe39088d3d284056c`. The preprint is published on Zenodo at https://doi.org/10.5281/zenodo.25344439. OSF deposit status is unchanged.
 
 ## V1.0.1 verification
 
