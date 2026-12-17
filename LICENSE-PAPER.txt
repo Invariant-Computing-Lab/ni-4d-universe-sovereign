@@ -1,0 +1,7 @@
+Copyright (c) 2026 Emirhan Yıldırım.
+The original manuscript text and author-created tables in paper/ are licensed under
+Creative Commons Attribution 4.0 International (CC BY 4.0).
+License: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode.en
+Attribution: Emirhan Yıldırım, ORCID https://orcid.org/0009-0002-5884-3660.
+Third-party materials, marks, model weights and datasets retain their respective rights.

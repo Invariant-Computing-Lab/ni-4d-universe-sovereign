@@ -1,0 +1,81 @@
+{
+  "scope": "CPU fixture; 64-mode synthetic skew tensor with norm 56.5; not CUDA or OLMoE",
+  "checks": {
+    "sources": true,
+    "rayleigh_witness": true,
+    "lanczos_dense_agreement": true,
+    "exact_64_dof": true,
+    "exact_16_dof": true,
+    "cayley_gradient": true,
+    "cayley_energy_identity": true,
+    "cached_forward": true,
+    "spectral_and_pca": true,
+    "checkpoint_roundtrip": true
+  },
+  "pass_": true,
+  "dense_vs_lanczos_abs_errors": {
+    "canonical": 6.661338147750939e-16,
+    "flat": 1.1102230246251565e-16,
+    "eps_0.05": 5.329070518200751e-15,
+    "eps_0.25": 2.6645352591003757e-15,
+    "scale_1.25": 5.773159728050814e-15
+  },
+  "N64_dofs": [
+    131106,
+    131106,
+    131105,
+    131106,
+    131106,
+    131106,
+    2082,
+    131105
+  ],
+  "N16_dofs": [
+    2058,
+    2058,
+    2057,
+    2058,
+    2058,
+    2058,
+    138,
+    2057
+  ],
+  "spectral_weight_norms": [
+    1.011979755386257,
+    1.0022957549153764
+  ],
+  "spectral_gradients_finite": true,
+  "pca_train_energy": 0.15161121955983015,
+  "canonical_train_energy": 0.12775880565873493,
+  "gradient_finite_difference": {
+    "W": {
+      "autograd": 0.05782139284254763,
+      "finite_difference": 0.05782138889909305,
+      "abs_error": 3.943454576771366e-09
+    },
+    "R": {
+      "autograd": -0.15619620863205846,
+      "finite_difference": -0.15619621152040963,
+      "abs_error": 2.8883511693500452e-09
+    },
+    "gamma": {
+      "autograd": -0.00010706096552316018,
+      "finite_difference": -0.00010706135977756048,
+      "abs_error": 3.9425440029902756e-10
+    },
+    "dt_raw": {
+      "autograd": 0.025889686166686323,
+      "finite_difference": 0.025889684396318557,
+      "abs_error": 1.7703677655800387e-09
+    },
+    "alpha_raw": {
+      "autograd": 0.033992615989215616,
+      "finite_difference": 0.03399261405689913,
+      "abs_error": 1.9323164873741305e-09
+    }
+  },
+  "energy_identity_abs_error": 2.070565940925917e-14,
+  "inviscid_relative_error": 4.440892098500626e-16,
+  "cached_forward_max_abs": 0.0,
+  "elapsed_seconds": 1.8068642219996036
+}

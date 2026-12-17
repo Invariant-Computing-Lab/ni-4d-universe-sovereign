@@ -1,0 +1,16 @@
+{
+  "scope": "offline mock only; no live Modal or GPU",
+  "checks": {
+    "call_id_saved": true,
+    "duplicate_blocked": true,
+    "pending_recovery_no_spawn": true,
+    "progress_recovered": true,
+    "stale_rejected": true,
+    "volume_final_recovered": true,
+    "ambiguous_submission_journal": true,
+    "ambiguous_duplicate_blocked": true,
+    "unknown_call_volume_recovery": true,
+    "call_id_fallback": true
+  },
+  "pass_": true
+}

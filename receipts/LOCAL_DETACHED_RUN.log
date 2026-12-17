@@ -1,0 +1,25 @@
+Submitting detached request: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Submitted: fc-test 
+Safe to close CMD. Use NI_4D_UNIVERSE_RECOVER.cmd later.
+Final Volume receipt not available/verified: sovereign_publication_v1_3/runs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json
+Progress unavailable: sovereign_publication_v1_3/runs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/progress.json
+No verified terminal result: TimeoutError pending
+No new GPU call submitted. Check Modal dashboard and run RECOVER again later. Never delete journal while call status is uncertain.
+Final Volume receipt not available/verified: sovereign_publication_v1_3/runs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json
+Last committed stage: geometry_compiled
+No verified terminal result: TimeoutError pending
+No new GPU call submitted. Check Modal dashboard and run RECOVER again later. Never delete journal while call status is uncertain.
+Final Volume receipt not available/verified: Invalid/stale final receipt
+Progress unavailable: Wrong progress request
+No verified terminal result: TimeoutError pending
+No new GPU call submitted. Check Modal dashboard and run RECOVER again later. Never delete journal while call status is uncertain.
+RECEIPT: /tmp/tmpv7mhnd7f/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json STATUS: COMPLETED RECOVERY: False
+Submitting detached request: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+RECEIPT: /tmp/tmpjfzpl5u1/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json STATUS: COMPLETED RECOVERY: False
+Submitting detached request: aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
+Submitted: fc-test 
+Safe to close CMD. Use NI_4D_UNIVERSE_RECOVER.cmd later.
+Final Volume receipt not available/verified: sovereign_publication_v1_3/runs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json
+Progress unavailable: sovereign_publication_v1_3/runs/aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa/progress.json
+RECEIPT: /tmp/tmp0v04xbpl/NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json STATUS: COMPLETED RECOVERY: False
+{'call_id_saved': True, 'duplicate_blocked': True, 'pending_recovery_no_spawn': True, 'progress_recovered': True, 'stale_rejected': True, 'volume_final_recovered': True, 'ambiguous_submission_journal': True, 'ambiguous_duplicate_blocked': True, 'unknown_call_volume_recovery': True, 'call_id_fallback': True}

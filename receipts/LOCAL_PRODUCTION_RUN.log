@@ -1,0 +1,1 @@
+{'sources': True, 'rayleigh_witness': True, 'lanczos_dense_agreement': True, 'exact_64_dof': True, 'exact_16_dof': True, 'cayley_gradient': True, 'cayley_energy_identity': True, 'cached_forward': True, 'spectral_and_pca': True, 'checkpoint_roundtrip': True}

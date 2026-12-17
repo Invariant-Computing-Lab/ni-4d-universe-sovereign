@@ -1,0 +1,25 @@
+{
+  "title": "A Sovereign Four-Dimensional Physical Operator for Autonomous Neural Dynamics: Energy Stability, Gauge Covariance, and Falsification on Real Transformer Trajectories",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "An autonomous learned operator should be able to iterate its own state without external norm repair. We construct a finite three-spatial-plus-time universe with a positive finite Weil metric, an orthogonal connection on a four-component fiber, and a skew nonlinear edge law. A two-stage Cayley midpoint update turns this law into an algebraically energy-bounded learned modal operator. We investigate real internal trajectories of the open OLMoE mixture-of-experts transformer, using a sealed 8192-dimensional core and 64 dynamical modes. The extended experiment trains eight operators on eight consecutive layer transitions and tests four unseen deeper transitions. All five structure-preserving operators retain every test trajectory in both FP32 and FP64 over 1000 autonomous steps. The canonical maximum final energy ratio is 0.125843; the matched unconstrained MLP and PCA-MLP lose all finite-energy trajectories by that horizon. The spectral-normalized residual MLP retains 93.066% with extreme energy growth. The compiled connection reduces unseen-depth geometric action by 44.318%. A physical-tensor-only variant achieves comparable in-range modal prediction and lower depth-OOD error with 62.97-fold fewer trainable scalars than the complete canonical operator. The experiments distinguish the contributions of the integrator, connection and fixed nonlinear tensor by matched and ablated controls. The construction, negative controls and immutable numerical ledgers are released together.",
+  "creators": [
+    {
+      "name": "Yıldırım, Emirhan",
+      "affiliation": "Invariant Computing Lab",
+      "orcid": "0009-0002-5884-3660"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": [
+    "geometric integration",
+    "gauge covariance",
+    "Cayley midpoint",
+    "Weil metric",
+    "neural dynamics",
+    "OLMoE",
+    "reproducibility"
+  ],
+  "related_identifiers": []
+}

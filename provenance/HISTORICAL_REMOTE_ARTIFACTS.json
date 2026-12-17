@@ -1,0 +1,107 @@
+{
+  "volume": "ni-4d-universe-vol",
+  "mount_prefix": "/ni-4d-universe",
+  "sealed": {
+    "volume_relative_path": "/pure_core_v3_1/runs/f16da911d03f4c50a93aefb3e1d6f17c/PURE_CORE_STATE.safetensors",
+    "sha256": "b5c347e4f814077918f5c65467327fbd5e755c55b1adafc4a058474f5c692e65",
+    "bytes": 538379104,
+    "dim": 8192,
+    "eigen_action_error": 2.266173087105115e-15,
+    "orthogonality_error": 3.653716263527199e-15,
+    "local_fixture": false,
+    "recomputed_spectrum": false
+  },
+  "v1_3_run": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/",
+  "checkpoints": {
+    "sovereign_4d_canonical": {
+      "path": "sovereign_4d_canonical.safetensors",
+      "sha256": "49a11ce33abf5dc11290b0bc07c1fb9fdca4b6339a09aa2dc65c5f05ba66e050",
+      "bytes": 8947272,
+      "kind": "full",
+      "dof": 131106,
+      "train_RMS": 0.19988094968925058,
+      "best_step": 475,
+      "best_validation_four_step_mse": 0.6372618690133095,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/sovereign_4d_canonical.safetensors"
+    },
+    "sovereign_4d_flat": {
+      "path": "sovereign_4d_flat.safetensors",
+      "sha256": "a44e2b16aa9cb5a8523d1ce1df642b512f24b28c8797b5f3f5c0ce7bd4d0c5e0",
+      "bytes": 8947272,
+      "kind": "full",
+      "dof": 131106,
+      "train_RMS": 0.0162244819164446,
+      "best_step": 100,
+      "best_validation_four_step_mse": 1.1502852022647858,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/sovereign_4d_flat.safetensors"
+    },
+    "sovereign_pca64_cayley": {
+      "path": "sovereign_pca64_cayley.safetensors",
+      "sha256": "4d742111960f4ddde82a3a031d1b3f1bb776107b402b41c4975d9f851adaa59d",
+      "bytes": 8947272,
+      "kind": "W_only",
+      "dof": 131105,
+      "train_RMS": 0.25319864190332575,
+      "best_step": 500,
+      "best_validation_four_step_mse": 0.6523190617561341,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/sovereign_pca64_cayley.safetensors"
+    },
+    "euclidean_mlp_matched": {
+      "path": "euclidean_mlp_matched.safetensors",
+      "sha256": "3a3b6cb18e80676861b1eab612d01e50a25ec2e12e01038ed41e09ac1999d28c",
+      "bytes": 8385920,
+      "kind": "mlp",
+      "dof": 131106,
+      "train_RMS": 0.19988094968925058,
+      "best_step": 450,
+      "best_validation_four_step_mse": 0.3558642026036978,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/euclidean_mlp_matched.safetensors"
+    },
+    "euclidean_mlp_spectral_norm": {
+      "path": "euclidean_mlp_spectral_norm.safetensors",
+      "sha256": "25bc2bfc2f589058f1a238d73408a13d2db126215a05ffbd29a88279f5b0faa6",
+      "bytes": 8395072,
+      "kind": "spectral",
+      "dof": 131106,
+      "train_RMS": 0.19988094968925058,
+      "best_step": 425,
+      "best_validation_four_step_mse": 0.4010164406150579,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/euclidean_mlp_spectral_norm.safetensors"
+    },
+    "euclidean_pca64_mlp": {
+      "path": "euclidean_pca64_mlp.safetensors",
+      "sha256": "b3022971becccea0792e48631130bfeb92d69881e516e3a6db357d274373b06b",
+      "bytes": 8385920,
+      "kind": "mlp",
+      "dof": 131106,
+      "train_RMS": 0.25319864190332575,
+      "best_step": 500,
+      "best_validation_four_step_mse": 0.3316956181079149,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/euclidean_pca64_mlp.safetensors"
+    },
+    "sovereign_4d_B0_only": {
+      "path": "sovereign_4d_B0_only.safetensors",
+      "sha256": "32b184d5dc557567b72d3d1cfeecf4ffe1fcc5a95e2b3de3ab5be0dde5f7b2b7",
+      "bytes": 8947272,
+      "kind": "B0_only",
+      "dof": 2082,
+      "train_RMS": 0.19988094968925058,
+      "best_step": 500,
+      "best_validation_four_step_mse": 0.6369515188038349,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/sovereign_4d_B0_only.safetensors"
+    },
+    "sovereign_4d_W_only": {
+      "path": "sovereign_4d_W_only.safetensors",
+      "sha256": "44e5ec06c34d2e81923f8506c06f2802dc7119ee71006d874c8ae957ced7fdf2",
+      "bytes": 8947272,
+      "kind": "W_only",
+      "dof": 131105,
+      "train_RMS": 0.19988094968925058,
+      "best_step": 500,
+      "best_validation_four_step_mse": 0.6371368646621705,
+      "volume_relative_path": "/sovereign_publication_v1_3/runs/78bfb5ec3fdf41c7a3069615ceb00ac1/sovereign_4d_W_only.safetensors"
+    }
+  },
+  "included_in_release": false,
+  "scope": "Original remote artifact metadata copied from the production receipts; remote bytes not accessed in release preparation."
+}

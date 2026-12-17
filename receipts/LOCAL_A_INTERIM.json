@@ -1,0 +1,335 @@
+{
+  "section_A": {
+    "A0": {
+      "physics": {
+        "eigen_action_error": 1.6187784227658894e-15,
+        "max_eigenpair_relative_residual": 9.490228682265361e-15,
+        "orthogonality_error": 2.1150565625910404e-15,
+        "L_min": 0.9623370598984871,
+        "lower_bound": 0.5206734353262338,
+        "beta": 19.58446052381683,
+        "pass_": true,
+        "tensor_energy_error_fp64": 1.4282462456579254e-17,
+        "tensor_extraction_relative_error": 7.353544394001426e-16,
+        "stored_bf16_tensor_energy_fp64": 1.1215914244915314e-17,
+        "tensor_gauge_error": 1.6051583431835317e-15,
+        "chart_gauge_error": 8.243742911868283e-16,
+        "bf16_contraction_energy_error": 0.00012622611910103086,
+        "nonzero_B_norm": 1.6196972998738717
+      },
+      "energy_on_test": 1.997985893991547e-17,
+      "inviscid": {
+        "method": "cayley",
+        "dt": 0.05,
+        "nu": 0.0,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "failure": null,
+        "ieee_inf": false,
+        "nonfinite_kind": null,
+        "max_energy_ratio": 1.0000000000000306,
+        "last_finite_max_energy_ratio": 1.0000000000000306,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 3.186340080674199e-14,
+        "max_step_energy_increase_over_initial": 1.6127922550695782e-15,
+        "final_energy_ratio": 0.9999999999999971,
+        "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+      },
+      "viscous": {
+        "method": "cayley",
+        "dt": 0.05,
+        "nu": 0.3,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "failure": null,
+        "ieee_inf": false,
+        "nonfinite_kind": null,
+        "max_energy_ratio": 1.0,
+        "last_finite_max_energy_ratio": 1.0,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 1.0,
+        "max_step_energy_increase_over_initial": 0.0,
+        "final_energy_ratio": 4.099945380480021e-27,
+        "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+      },
+      "inviscid_dt_0.005": {
+        "method": "cayley",
+        "dt": 0.005,
+        "nu": 0.0,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "failure": null,
+        "ieee_inf": false,
+        "nonfinite_kind": null,
+        "max_energy_ratio": 1.0000000000000362,
+        "last_finite_max_energy_ratio": 1.0000000000000362,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 3.6193270602780103e-14,
+        "max_step_energy_increase_over_initial": 1.6187996732294741e-15,
+        "final_energy_ratio": 1.0000000000000016,
+        "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+      },
+      "viscous_dt_0.005": {
+        "method": "cayley",
+        "dt": 0.005,
+        "nu": 0.3,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "failure": null,
+        "ieee_inf": false,
+        "nonfinite_kind": null,
+        "max_energy_ratio": 1.0,
+        "last_finite_max_energy_ratio": 1.0,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 0.9995883779243483,
+        "max_step_energy_increase_over_initial": 0.0,
+        "final_energy_ratio": 0.0007552162941049053,
+        "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+      },
+      "pass_": true
+    },
+    "A1": {
+      "min_eigenvalue": -0.386859496239391,
+      "quadratic_energy": -0.386859496239391,
+      "cholesky_info": 4,
+      "universe_error": "nonpositive Weil metric",
+      "pass_": true
+    },
+    "A2": {
+      "canonical": {
+        "round_trip_max_error": 2.4424906541753444e-15,
+        "relative_self_adjoint_error": 9.781746479618516e-17,
+        "L_min": 0.9623370598984865,
+        "lam_lower": 0.5206734353262338,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "flat": {
+        "round_trip_max_error": 0.0,
+        "relative_self_adjoint_error": 9.097304921301838e-17,
+        "L_min": 0.5206734353262353,
+        "lam_lower": 0.5206734353262338,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "eps_0.05": {
+        "round_trip_max_error": 0.07224628796940302,
+        "relative_self_adjoint_error": 9.910985741907183e-17,
+        "L_min": 0.9664105136895472,
+        "lam_lower": 0.5206734353262338,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "eps_0.25": {
+        "round_trip_max_error": 0.339556734321266,
+        "relative_self_adjoint_error": 1.0046047954537612e-16,
+        "L_min": 0.9704462537745829,
+        "lam_lower": 0.5206734353262338,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "scale_1.25": {
+        "round_trip_max_error": 0.5625000000000036,
+        "relative_self_adjoint_error": 1.0754406850424915e-16,
+        "L_min": 0.14501068328294586,
+        "lam_lower": 0.5206734353262338,
+        "lower_bound_broken": true,
+        "non_self_adjoint": false
+      },
+      "pass_": true,
+      "identity": "Reverse links are A^T for every A; L_xy=-S_x A_xy S_y and L_yx=L_xy^T. Symmetry holds independently of orthogonality."
+    },
+    "A3": {
+      "aligned_0.05": {
+        "relative_perturbation": 0.05,
+        "energy_error": 0.049937616943892246,
+        "rollout": {
+          "method": "cayley",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "failure": null,
+          "ieee_inf": false,
+          "nonfinite_kind": null,
+          "max_energy_ratio": 15.398878996790849,
+          "last_finite_max_energy_ratio": 15.398878996790849,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 14.398878996790849,
+          "max_step_energy_increase_over_initial": 0.03323896470001773,
+          "final_energy_ratio": 14.707342051172894,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "cayley_fine_step": null,
+        "rk4": {
+          "method": "rk4",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "failure": null,
+          "ieee_inf": false,
+          "nonfinite_kind": null,
+          "max_energy_ratio": 15.398849262074418,
+          "last_finite_max_energy_ratio": 15.398849262074418,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 14.398849262074418,
+          "max_step_energy_increase_over_initial": 0.03323888607979601,
+          "final_energy_ratio": 14.707307680293015,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "rk4_blew_up": false,
+        "rk4_blowup_step": null
+      },
+      "aligned_0.2": {
+        "relative_perturbation": 0.2,
+        "energy_error": 0.1961161351381841,
+        "rollout": {
+          "method": "cayley",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 172,
+          "blew_up": true,
+          "blowup_step": 173,
+          "failure": {
+            "stage": "corrector",
+            "reason": "symmetric_part_nonpositive",
+            "min_symmetric_eigenvalue": -13.839903852483591
+          },
+          "ieee_inf": false,
+          "nonfinite_kind": null,
+          "max_energy_ratio": 116736.9148645876,
+          "last_finite_max_energy_ratio": 116736.9148645876,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 116735.9148645876,
+          "max_step_energy_increase_over_initial": 102525.65232603173,
+          "final_energy_ratio": null,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "cayley_fine_step": null,
+        "rk4": {
+          "method": "rk4",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 174,
+          "blew_up": true,
+          "blowup_step": 175,
+          "failure": {
+            "reason": "nonfinite_energy_or_state",
+            "ieee_inf": false
+          },
+          "ieee_inf": false,
+          "nonfinite_kind": "NaN_after_overflow",
+          "max_energy_ratio": 6.88383938955932e+84,
+          "last_finite_max_energy_ratio": 6.88383938955932e+84,
+          "first_ratio_gt_1e6": 173,
+          "max_relative_energy_drift": 6.88383938955932e+84,
+          "max_step_energy_increase_over_initial": 6.88383938955932e+84,
+          "final_energy_ratio": null,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "rk4_blew_up": true,
+        "rk4_blowup_step": 175
+      },
+      "random_0.05": {
+        "relative_perturbation": 0.05000000000000001,
+        "energy_error": 0.0035926846781775116,
+        "rollout": {
+          "method": "cayley",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "failure": null,
+          "ieee_inf": false,
+          "nonfinite_kind": null,
+          "max_energy_ratio": 1.4831894140135038,
+          "last_finite_max_energy_ratio": 1.4831894140135038,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 0.4831894140135038,
+          "max_step_energy_increase_over_initial": 0.00039736450866500035,
+          "final_energy_ratio": 1.073099118696446,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "cayley_fine_step": null,
+        "rk4": null,
+        "rk4_blew_up": false,
+        "rk4_blowup_step": null
+      },
+      "random_0.2": {
+        "relative_perturbation": 0.20000000000000004,
+        "energy_error": 0.01410927226755701,
+        "rollout": {
+          "method": "cayley",
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 1824,
+          "blew_up": true,
+          "blowup_step": 1825,
+          "failure": {
+            "reason": "energy_ratio_gt_1e6"
+          },
+          "ieee_inf": false,
+          "nonfinite_kind": null,
+          "max_energy_ratio": 1533116.736888738,
+          "last_finite_max_energy_ratio": 1533116.736888738,
+          "first_ratio_gt_1e6": 1825,
+          "max_relative_energy_drift": 1533115.736888738,
+          "max_step_energy_increase_over_initial": 1137468.0369439092,
+          "final_energy_ratio": null,
+          "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+        },
+        "cayley_fine_step": null,
+        "rk4": null,
+        "rk4_blew_up": false,
+        "rk4_blowup_step": null
+      },
+      "pass_": true
+    }
+  },
+  "geometry_validation": {
+    "train_Q_identity": 289196.83026157523,
+    "train_Q_compiled": 286648.6989573005,
+    "holdout_Q_identity": 72143.97138051024,
+    "holdout_Q_compiled": 72024.71248129035,
+    "holonomy_rms": 0.3565141634322353,
+    "orthogonality_error": 2.3314683517128287e-15
+  },
+  "geometry_test": {
+    "holdout_Q_identity": 144121.93437786022,
+    "holdout_Q_compiled": 143881.429404715
+  },
+  "geometry_ood": {
+    "holdout_Q_identity": 72451.00013376753,
+    "holdout_Q_compiled": 72289.73693408248
+  },
+  "sha256_before": {
+    "universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b",
+    "LOCAL_CORE_FIXTURE.safetensors": "af28a36b5b2de8f2aa9485229d94ab09407d6aa953343552dc1832ded4f704ef"
+  },
+  "sha256_after": {
+    "universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b",
+    "LOCAL_CORE_FIXTURE.safetensors": "af28a36b5b2de8f2aa9485229d94ab09407d6aa953343552dc1832ded4f704ef"
+  }
+}

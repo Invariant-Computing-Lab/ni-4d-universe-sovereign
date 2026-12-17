@@ -1,0 +1,1882 @@
+[
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/M2/min_eigenvalue",
+    "raw": 0.38685949623939087,
+    "format": ".9g",
+    "rendered": "0.386859496"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/M2/min_eigenvalue",
+    "raw": 0.38685949623939087,
+    "format": ".9g",
+    "rendered": "0.386859496"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/M2/condition",
+    "raw": 3.7680680586217545,
+    "format": ".7g",
+    "rendered": "3.768068"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/M2/condition",
+    "raw": 3.7680680586217545,
+    "format": ".7g",
+    "rendered": "3.768068"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/M2/relative_45_55_difference",
+    "raw": "6.590983943338052839151940440641800669760179433586147268382635951e-44",
+    "format": ".6g",
+    "rendered": "6.59098e-44"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/M2/relative_45_55_difference",
+    "raw": "6.590983943338052839151940440641800669760179433586147268382635951e-44",
+    "format": ".6g",
+    "rendered": "6.59098e-44"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/M2/sealed_metric_error",
+    "raw": 0.0,
+    "format": ".3g",
+    "rendered": "0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/M2/sealed_metric_error",
+    "raw": 0.0,
+    "format": ".3g",
+    "rendered": "0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/physics/canonical/L_min",
+    "raw": 1.3239831459057136,
+    "format": ".8g",
+    "rendered": "1.3239831"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/physics/canonical/L_min",
+    "raw": 1.3808914596074418,
+    "format": ".8g",
+    "rendered": "1.3808915"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/physics/canonical/lower_bound",
+    "raw": 1.2335875257179514,
+    "format": ".8g",
+    "rendered": "1.2335875"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/physics/canonical/lower_bound",
+    "raw": 1.2335875257179514,
+    "format": ".8g",
+    "rendered": "1.2335875"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/physics/canonical/tensor_energy_error_fp64",
+    "raw": 1.4338535114869283e-18,
+    "format": ".4e",
+    "rendered": "1.4339e-18"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/physics/canonical/tensor_energy_error_fp64",
+    "raw": 9.851001393294804e-19,
+    "format": ".4e",
+    "rendered": "9.8510e-19"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/physics/canonical/tensor_gauge_error",
+    "raw": 6.72771725464496e-16,
+    "format": ".4e",
+    "rendered": "6.7277e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/physics/canonical/tensor_gauge_error",
+    "raw": 6.932399053932749e-16,
+    "format": ".4e",
+    "rendered": "6.9324e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/physics/canonical/chart_gauge_error",
+    "raw": 2.513900800979232e-15,
+    "format": ".4e",
+    "rendered": "2.5139e-15"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/physics/canonical/chart_gauge_error",
+    "raw": 2.4816404665051657e-15,
+    "format": ".4e",
+    "rendered": "2.4816e-15"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A0/inviscid/max_relative_energy_drift",
+    "raw": 4.884981308350689e-14,
+    "format": ".4e",
+    "rendered": "4.8850e-14"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A0/inviscid/max_relative_energy_drift",
+    "raw": 2.2426505097428162e-14,
+    "format": ".4e",
+    "rendered": "2.2427e-14"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A0/inviscid_dt_0.005/max_relative_energy_drift",
+    "raw": 2.2426505097428162e-14,
+    "format": ".4e",
+    "rendered": "2.2427e-14"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A0/inviscid_dt_0.005/max_relative_energy_drift",
+    "raw": 2.3092638912203256e-14,
+    "format": ".4e",
+    "rendered": "2.3093e-14"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A0/viscous/max_step_energy_increase_over_initial",
+    "raw": 0.0,
+    "format": ".3g",
+    "rendered": "0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A0/viscous/max_step_energy_increase_over_initial",
+    "raw": 0.0,
+    "format": ".3g",
+    "rendered": "0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A1/quadratic_energy",
+    "raw": -0.3868594962393914,
+    "format": ".9g",
+    "rendered": "-0.386859496"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A1/quadratic_energy",
+    "raw": -0.3868594962393914,
+    "format": ".9g",
+    "rendered": "-0.386859496"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A2/scale_1.25/L_min",
+    "raw": 0.7538768195096088,
+    "format": ".8g",
+    "rendered": "0.75387682"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A2/scale_1.25/L_min",
+    "raw": 0.823215862338216,
+    "format": ".8g",
+    "rendered": "0.82321586"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rk4_blowup_step",
+    "raw": 212,
+    "format": "d",
+    "rendered": "212"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rk4_blowup_step",
+    "raw": 367,
+    "format": "d",
+    "rendered": "367"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/rollout/max_energy_ratio",
+    "raw": 1.205616875747448,
+    "format": ".9g",
+    "rendered": "1.20561688"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/rollout/max_energy_ratio",
+    "raw": 1.1608167071488844,
+    "format": ".9g",
+    "rendered": "1.16081671"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/gates/A3",
+    "raw": true,
+    "format": "bool",
+    "rendered": "PASS"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/gates/A3",
+    "raw": false,
+    "format": "bool",
+    "rendered": "FAIL"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointers": [
+      "/gates"
+    ],
+    "raw": [
+      {
+        "locked_sources": true,
+        "real_model_and_tokens": true,
+        "A0": true,
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "geometry": true,
+        "matched_dof": true,
+        "sovereign_stable": true,
+        "gauge_ood": true
+      }
+    ],
+    "operation": "gate_count",
+    "value": 10,
+    "format": "d",
+    "rendered": "10"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointers": [
+      "/gates"
+    ],
+    "raw": [
+      {
+        "locked_sources": true,
+        "real_model_and_tokens": true,
+        "A0": true,
+        "A1": true,
+        "A2": true,
+        "A3": true,
+        "geometry": true,
+        "matched_dof": true,
+        "sovereign_stable": true,
+        "gauge_ood": true
+      }
+    ],
+    "operation": "gate_total",
+    "value": 10,
+    "format": "d",
+    "rendered": "10"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/gates"
+    ],
+    "raw": [
+      {
+        "locked_sources": true,
+        "real_model_and_tokens": true,
+        "A0": true,
+        "A1": true,
+        "A2": true,
+        "A3": false,
+        "geometry": true,
+        "matched_dof": true,
+        "sovereign_stable": true,
+        "gauge_ood": true
+      }
+    ],
+    "operation": "gate_count",
+    "value": 9,
+    "format": "d",
+    "rendered": "9"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/gates"
+    ],
+    "raw": [
+      {
+        "locked_sources": true,
+        "real_model_and_tokens": true,
+        "A0": true,
+        "A1": true,
+        "A2": true,
+        "A3": false,
+        "geometry": true,
+        "matched_dof": true,
+        "sovereign_stable": true,
+        "gauge_ood": true
+      }
+    ],
+    "operation": "gate_total",
+    "value": 10,
+    "format": "d",
+    "rendered": "10"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/train",
+    "raw": 0.5754417476536471,
+    "format": "pct",
+    "rendered": "57.544%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/validation",
+    "raw": 0.5964184821330196,
+    "format": "pct",
+    "rendered": "59.642%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/test",
+    "raw": 0.5822477789383821,
+    "format": "pct",
+    "rendered": "58.225%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/captured_ambient_energy_fraction/ood_test",
+    "raw": 0.5045748349300551,
+    "format": "pct",
+    "rendered": "50.457%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/train",
+    "raw": 0.0037914054780471686,
+    "format": "pct",
+    "rendered": "0.379%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/validation",
+    "raw": 0.0029341454296046045,
+    "format": "pct",
+    "rendered": "0.293%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/test",
+    "raw": 0.0036595308891345583,
+    "format": "pct",
+    "rendered": "0.366%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/captured_ambient_energy_fraction/ood_test",
+    "raw": 0.006743915698513667,
+    "format": "pct",
+    "rendered": "0.674%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/captured_ambient_energy_fraction/train",
+    "raw": 0.923381781572631,
+    "format": "pct",
+    "rendered": "92.338%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/captured_ambient_energy_fraction/validation",
+    "raw": 0.9295667374353047,
+    "format": "pct",
+    "rendered": "92.957%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/captured_ambient_energy_fraction/test",
+    "raw": 0.915990374393842,
+    "format": "pct",
+    "rendered": "91.599%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/captured_ambient_energy_fraction/ood_test",
+    "raw": 0.8021430974898127,
+    "format": "pct",
+    "rendered": "80.214%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_validation/train_Q_identity",
+    "raw": 1067094.870693766,
+    "format": ".3f",
+    "rendered": "1067094.871"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_validation/train_Q_compiled",
+    "raw": 537801.4544318758,
+    "format": ".3f",
+    "rendered": "537801.454"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_validation/train_Q_identity",
+      "/geometry_validation/train_Q_compiled"
+    ],
+    "raw": [
+      1067094.870693766,
+      537801.4544318758
+    ],
+    "operation": "improvement_pct",
+    "value": 49.60134574705367,
+    "format": ".3f",
+    "rendered": "49.601"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_validation/holdout_Q_identity",
+    "raw": 354276.6581348986,
+    "format": ".3f",
+    "rendered": "354276.658"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_validation/holdout_Q_compiled",
+    "raw": 173953.10314019356,
+    "format": ".3f",
+    "rendered": "173953.103"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_validation/holdout_Q_identity",
+      "/geometry_validation/holdout_Q_compiled"
+    ],
+    "raw": [
+      354276.6581348986,
+      173953.10314019356
+    ],
+    "operation": "improvement_pct",
+    "value": 50.89907868726786,
+    "format": ".3f",
+    "rendered": "50.899"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_test/holdout_Q_identity",
+    "raw": 540766.4947142664,
+    "format": ".3f",
+    "rendered": "540766.495"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_test/holdout_Q_compiled",
+    "raw": 269411.1295366747,
+    "format": ".3f",
+    "rendered": "269411.130"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_test/holdout_Q_identity",
+      "/geometry_test/holdout_Q_compiled"
+    ],
+    "raw": [
+      540766.4947142664,
+      269411.1295366747
+    ],
+    "operation": "improvement_pct",
+    "value": 50.17976665158817,
+    "format": ".3f",
+    "rendered": "50.180"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_ood/holdout_Q_identity",
+    "raw": 2481242.2866270705,
+    "format": ".3f",
+    "rendered": "2481242.287"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/geometry_ood/holdout_Q_compiled",
+    "raw": 1381603.6054481808,
+    "format": ".3f",
+    "rendered": "1381603.605"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_ood/holdout_Q_identity",
+      "/geometry_ood/holdout_Q_compiled"
+    ],
+    "raw": [
+      2481242.2866270705,
+      1381603.6054481808
+    ],
+    "operation": "improvement_pct",
+    "value": 44.31806950516336,
+    "format": ".3f",
+    "rendered": "44.318"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout/1000/max_energy_ratio",
+    "raw": 0.1258530467748642,
+    "format": ".6g",
+    "rendered": "0.125853"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout_fp64/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.12584259047468377,
+    "format": ".6g",
+    "rendered": "0.125843"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/gauge_ood_relative_error",
+    "raw": 9.45232827578281e-16,
+    "format": ".4e",
+    "rendered": "9.4523e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/rollout/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/rollout/1000/max_energy_ratio",
+    "raw": 0.05381335690617561,
+    "format": ".6g",
+    "rendered": "0.0538134"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/rollout_fp64/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.053809642060043315,
+    "format": ".6g",
+    "rendered": "0.0538096"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/gauge_ood_relative_error",
+    "raw": 1.7142128630231021e-15,
+    "format": ".4e",
+    "rendered": "1.7142e-15"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/dof",
+    "raw": 131105,
+    "format": "d",
+    "rendered": "131105"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/rollout/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/rollout/1000/max_energy_ratio",
+    "raw": 0.2119292914867401,
+    "format": ".6g",
+    "rendered": "0.211929"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/rollout_fp64/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.21195610642230728,
+    "format": ".6g",
+    "rendered": "0.211956"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/gauge_ood_relative_error",
+    "raw": 0.8565372694466765,
+    "format": ".4e",
+    "rendered": "8.5654e-01"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/rollout/1000/finite_fraction",
+    "raw": 0.0,
+    "format": "pct",
+    "rendered": "0.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/rollout/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/rollout_fp64/1000/finite_fraction",
+    "raw": 0.0,
+    "format": "pct",
+    "rendered": "0.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/rollout_fp64/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/gauge_ood_relative_error",
+    "raw": 0.9758855052723279,
+    "format": ".4e",
+    "rendered": "9.7589e-01"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout/1000/finite_fraction",
+    "raw": 0.91162109375,
+    "format": "pct",
+    "rendered": "91.162%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/finite_fraction",
+    "raw": 0.9306640625,
+    "format": "pct",
+    "rendered": "93.066%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/gauge_ood_relative_error",
+    "raw": 0.9410297330192998,
+    "format": ".4e",
+    "rendered": "9.4103e-01"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/rollout/1000/finite_fraction",
+    "raw": 0.0,
+    "format": "pct",
+    "rendered": "0.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/rollout/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/rollout_fp64/1000/finite_fraction",
+    "raw": 0.0,
+    "format": "pct",
+    "rendered": "0.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/rollout_fp64/1000/max_energy_ratio",
+    "raw": "INF",
+    "format": ".6g",
+    "rendered": "INF"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/gauge_ood_relative_error",
+    "raw": 0.8714238109886925,
+    "format": ".4e",
+    "rendered": "8.7142e-01"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/dof",
+    "raw": 2082,
+    "format": "d",
+    "rendered": "2082"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/rollout/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/rollout/1000/max_energy_ratio",
+    "raw": 0.1190282553434372,
+    "format": ".6g",
+    "rendered": "0.119028"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/rollout_fp64/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.11902258752467446,
+    "format": ".6g",
+    "rendered": "0.119023"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/gauge_ood_relative_error",
+    "raw": 9.532048191313708e-16,
+    "format": ".4e",
+    "rendered": "9.5320e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/dof",
+    "raw": 131105,
+    "format": "d",
+    "rendered": "131105"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/rollout/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/rollout/1000/max_energy_ratio",
+    "raw": 0.1312965303659439,
+    "format": ".6g",
+    "rendered": "0.131297"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/rollout_fp64/1000/finite_fraction",
+    "raw": 1.0,
+    "format": "pct",
+    "rendered": "100.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.13128450578847095,
+    "format": ".6g",
+    "rendered": "0.131285"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/gauge_ood_relative_error",
+    "raw": 9.437432395080096e-16,
+    "format": ".4e",
+    "rendered": "9.4374e-16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/one_step/relative_l2",
+    "raw": 0.28672852762682816,
+    "format": "pct",
+    "rendered": "28.673%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/one_step/cosine",
+    "raw": 0.9694815737004508,
+    "format": ".5f",
+    "rendered": "0.96948"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/relative_l2",
+    "raw": 0.5180280571945297,
+    "format": "pct",
+    "rendered": "51.803%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/cosine",
+    "raw": 0.9018376231750315,
+    "format": ".5f",
+    "rendered": "0.90184"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/eight_step/relative_l2",
+    "raw": 0.9979428314677208,
+    "format": "pct",
+    "rendered": "99.794%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/eight_step/cosine",
+    "raw": 0.07442413476854359,
+    "format": ".5f",
+    "rendered": "0.07442"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/one_step/relative_l2",
+    "raw": 0.5502697794487548,
+    "format": "pct",
+    "rendered": "55.027%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/one_step/cosine",
+    "raw": 0.8349905394566544,
+    "format": ".5f",
+    "rendered": "0.83499"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/four_step/relative_l2",
+    "raw": 0.8436187754096935,
+    "format": "pct",
+    "rendered": "84.362%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/four_step/cosine",
+    "raw": 0.5370306913152462,
+    "format": ".5f",
+    "rendered": "0.53703"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/eight_step/relative_l2",
+    "raw": 0.956003672236922,
+    "format": "pct",
+    "rendered": "95.600%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/accuracy/eight_step/cosine",
+    "raw": 0.29338964140530666,
+    "format": ".5f",
+    "rendered": "0.29339"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/one_step/relative_l2",
+    "raw": 0.29356357578969405,
+    "format": "pct",
+    "rendered": "29.356%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/one_step/cosine",
+    "raw": 0.9663215876945414,
+    "format": ".5f",
+    "rendered": "0.96632"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/four_step/relative_l2",
+    "raw": 0.5418611954868373,
+    "format": "pct",
+    "rendered": "54.186%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/four_step/cosine",
+    "raw": 0.877547430821447,
+    "format": ".5f",
+    "rendered": "0.87755"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/eight_step/relative_l2",
+    "raw": 0.9980814450275912,
+    "format": "pct",
+    "rendered": "99.808%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/accuracy/eight_step/cosine",
+    "raw": 0.08436105234410347,
+    "format": ".5f",
+    "rendered": "0.08436"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/one_step/relative_l2",
+    "raw": 0.2451598873648161,
+    "format": "pct",
+    "rendered": "24.516%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/one_step/cosine",
+    "raw": 0.9714886301602853,
+    "format": ".5f",
+    "rendered": "0.97149"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/four_step/relative_l2",
+    "raw": 0.397137275165417,
+    "format": "pct",
+    "rendered": "39.714%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/four_step/cosine",
+    "raw": 0.9177627382653216,
+    "format": ".5f",
+    "rendered": "0.91776"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/eight_step/relative_l2",
+    "raw": 0.871222152151141,
+    "format": "pct",
+    "rendered": "87.122%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/accuracy/eight_step/cosine",
+    "raw": 0.4922878950610548,
+    "format": ".5f",
+    "rendered": "0.49229"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/one_step/relative_l2",
+    "raw": 0.2502484259739081,
+    "format": "pct",
+    "rendered": "25.025%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/one_step/cosine",
+    "raw": 0.9701058436126798,
+    "format": ".5f",
+    "rendered": "0.97011"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/four_step/relative_l2",
+    "raw": 0.413679783553603,
+    "format": "pct",
+    "rendered": "41.368%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/four_step/cosine",
+    "raw": 0.9104368703866413,
+    "format": ".5f",
+    "rendered": "0.91044"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/eight_step/relative_l2",
+    "raw": 0.9737766117534353,
+    "format": "pct",
+    "rendered": "97.378%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/accuracy/eight_step/cosine",
+    "raw": 0.3429251206511212,
+    "format": ".5f",
+    "rendered": "0.34293"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/one_step/relative_l2",
+    "raw": 0.24877282489693403,
+    "format": "pct",
+    "rendered": "24.877%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/one_step/cosine",
+    "raw": 0.9708047670578804,
+    "format": ".5f",
+    "rendered": "0.97080"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/four_step/relative_l2",
+    "raw": 0.3889820045616092,
+    "format": "pct",
+    "rendered": "38.898%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/four_step/cosine",
+    "raw": 0.9213792964198922,
+    "format": ".5f",
+    "rendered": "0.92138"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/eight_step/relative_l2",
+    "raw": 0.8895855445009576,
+    "format": "pct",
+    "rendered": "88.959%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/accuracy/eight_step/cosine",
+    "raw": 0.4930655432204599,
+    "format": ".5f",
+    "rendered": "0.49307"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/one_step/relative_l2",
+    "raw": 0.28662830002606876,
+    "format": "pct",
+    "rendered": "28.663%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/one_step/cosine",
+    "raw": 0.9695158534988052,
+    "format": ".5f",
+    "rendered": "0.96952"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/four_step/relative_l2",
+    "raw": 0.5178281635211996,
+    "format": "pct",
+    "rendered": "51.783%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/four_step/cosine",
+    "raw": 0.9020002561449175,
+    "format": ".5f",
+    "rendered": "0.90200"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/eight_step/relative_l2",
+    "raw": 0.9979670345117928,
+    "format": "pct",
+    "rendered": "99.797%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/eight_step/cosine",
+    "raw": 0.07375474357590608,
+    "format": ".5f",
+    "rendered": "0.07375"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/one_step/relative_l2",
+    "raw": 0.2866873571519781,
+    "format": "pct",
+    "rendered": "28.669%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/one_step/cosine",
+    "raw": 0.9694963954204269,
+    "format": ".5f",
+    "rendered": "0.96950"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/four_step/relative_l2",
+    "raw": 0.517963776899914,
+    "format": "pct",
+    "rendered": "51.796%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/four_step/cosine",
+    "raw": 0.9018949550061369,
+    "format": ".5f",
+    "rendered": "0.90189"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/eight_step/relative_l2",
+    "raw": 0.9979497997492075,
+    "format": "pct",
+    "rendered": "99.795%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/eight_step/cosine",
+    "raw": 0.07423218709620127,
+    "format": ".5f",
+    "rendered": "0.07423"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.1899344371744901,
+    "format": "pct",
+    "rendered": "18.993%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.985730534938728,
+    "format": ".5f",
+    "rendered": "0.98573"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.5894650678735537,
+    "format": "pct",
+    "rendered": "58.947%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.8624635710772248,
+    "format": ".5f",
+    "rendered": "0.86246"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.5977655258374108,
+    "format": "pct",
+    "rendered": "59.777%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.8044168794911503,
+    "format": ".5f",
+    "rendered": "0.80442"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.928133902130221,
+    "format": "pct",
+    "rendered": "92.813%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_flat/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.3865214943007038,
+    "format": ".5f",
+    "rendered": "0.38652"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.18446389478852246,
+    "format": "pct",
+    "rendered": "18.446%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9875435711393062,
+    "format": ".5f",
+    "rendered": "0.98754"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.4841911998908662,
+    "format": "pct",
+    "rendered": "48.419%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_pca64_cayley/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.974517950396177,
+    "format": ".5f",
+    "rendered": "0.97452"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.15958767163510792,
+    "format": "pct",
+    "rendered": "15.959%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9888623334541747,
+    "format": ".5f",
+    "rendered": "0.98886"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.3800019164874584,
+    "format": "pct",
+    "rendered": "38.000%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_matched/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9645957444326242,
+    "format": ".5f",
+    "rendered": "0.96460"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.15303330065186582,
+    "format": "pct",
+    "rendered": "15.303%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9893188728299089,
+    "format": ".5f",
+    "rendered": "0.98932"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.3233725761214174,
+    "format": "pct",
+    "rendered": "32.337%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9874785858371046,
+    "format": ".5f",
+    "rendered": "0.98748"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.1551656408588148,
+    "format": "pct",
+    "rendered": "15.517%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9880755417083799,
+    "format": ".5f",
+    "rendered": "0.98808"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.3810533710212351,
+    "format": "pct",
+    "rendered": "38.105%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_pca64_mlp/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9333203767519965,
+    "format": ".5f",
+    "rendered": "0.93332"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.17456126925691587,
+    "format": "pct",
+    "rendered": "17.456%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9888510015830227,
+    "format": ".5f",
+    "rendered": "0.98885"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.4555909074166319,
+    "format": "pct",
+    "rendered": "45.559%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9872941882184357,
+    "format": ".5f",
+    "rendered": "0.98729"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/one_step/relative_l2",
+    "raw": 0.17866769423719583,
+    "format": "pct",
+    "rendered": "17.867%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/one_step/cosine",
+    "raw": 0.9880438678095941,
+    "format": ".5f",
+    "rendered": "0.98804"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.47559037736234355,
+    "format": "pct",
+    "rendered": "47.559%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.970691362172529,
+    "format": ".5f",
+    "rendered": "0.97069"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/dof",
+    "raw": 131106,
+    "format": "d",
+    "rendered": "131106"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/best_step",
+    "raw": 475,
+    "format": "d",
+    "rendered": "475"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/relative_l2",
+    "raw": 0.5180280571945297,
+    "format": "pct",
+    "rendered": "51.803%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/cosine",
+    "raw": 0.9018376231750315,
+    "format": ".5f",
+    "rendered": "0.90184"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.5894650678735537,
+    "format": "pct",
+    "rendered": "58.947%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.8624635710772248,
+    "format": ".5f",
+    "rendered": "0.86246"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/dof",
+    "raw": 2082,
+    "format": "d",
+    "rendered": "2082"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/best_step",
+    "raw": 500,
+    "format": "d",
+    "rendered": "500"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/four_step/relative_l2",
+    "raw": 0.5178281635211996,
+    "format": "pct",
+    "rendered": "51.783%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/accuracy/four_step/cosine",
+    "raw": 0.9020002561449175,
+    "format": ".5f",
+    "rendered": "0.90200"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.4555909074166319,
+    "format": "pct",
+    "rendered": "45.559%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_B0_only/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.9872941882184357,
+    "format": ".5f",
+    "rendered": "0.98729"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/dof",
+    "raw": 131105,
+    "format": "d",
+    "rendered": "131105"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/best_step",
+    "raw": 500,
+    "format": "d",
+    "rendered": "500"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/four_step/relative_l2",
+    "raw": 0.517963776899914,
+    "format": "pct",
+    "rendered": "51.796%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/accuracy/four_step/cosine",
+    "raw": 0.9018949550061369,
+    "format": ".5f",
+    "rendered": "0.90189"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/four_step/relative_l2",
+    "raw": 0.47559037736234355,
+    "format": "pct",
+    "rendered": "47.559%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_W_only/unseen_depth_L10_L14_ood/four_step/cosine",
+    "raw": 0.970691362172529,
+    "format": ".5f",
+    "rendered": "0.97069"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.05/energy_error",
+    "raw": 0.04993761694389225,
+    "format": ".5e",
+    "rendered": "4.99376e-02"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.05/rollout/max_energy_ratio",
+    "raw": 37640.360561171416,
+    "format": ".7g",
+    "rendered": "37640.36"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.05/rollout/blew_up",
+    "raw": true,
+    "format": "bool",
+    "rendered": "PASS"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/energy_error",
+    "raw": 0.19611613513818407,
+    "format": ".5e",
+    "rendered": "1.96116e-01"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rollout/max_energy_ratio",
+    "raw": 8157.263608509807,
+    "format": ".7g",
+    "rendered": "8157.264"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rollout/blew_up",
+    "raw": true,
+    "format": "bool",
+    "rendered": "PASS"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/energy_error",
+    "raw": 0.0002651153077012422,
+    "format": ".5e",
+    "rendered": "2.65115e-04"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/rollout/max_energy_ratio",
+    "raw": 1.1608167071488844,
+    "format": ".7g",
+    "rendered": "1.160817"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.05/rollout/blew_up",
+    "raw": false,
+    "format": "bool",
+    "rendered": "FAIL"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.2/energy_error",
+    "raw": 0.0010411668136017743,
+    "format": ".5e",
+    "rendered": "1.04117e-03"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.2/rollout/max_energy_ratio",
+    "raw": 1101905.5238302853,
+    "format": ".7g",
+    "rendered": "1101906"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/random_0.2/rollout/blew_up",
+    "raw": true,
+    "format": "bool",
+    "rendered": "PASS"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A2/eps_0.05/round_trip_max_error",
+    "raw": 0.08108563187968332,
+    "format": ".7g",
+    "rendered": "0.08108563"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A2/eps_0.05/round_trip_max_error",
+    "raw": 0.08119046880914871,
+    "format": ".7g",
+    "rendered": "0.08119047"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A2/eps_0.25/round_trip_max_error",
+    "raw": 0.4374625407680359,
+    "format": ".7g",
+    "rendered": "0.4374625"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A2/eps_0.25/round_trip_max_error",
+    "raw": 0.43798672541535,
+    "format": ".7g",
+    "rendered": "0.4379867"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_A/A2/scale_1.25/round_trip_max_error",
+    "raw": 0.5625000000000095,
+    "format": ".7g",
+    "rendered": "0.5625"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A2/scale_1.25/round_trip_max_error",
+    "raw": 0.5625000000000087,
+    "format": ".7g",
+    "rendered": "0.5625"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/section_B/models/sovereign_4d_canonical/dof",
+      "/section_B/models/sovereign_4d_B0_only/dof"
+    ],
+    "raw": [
+      131106,
+      2082
+    ],
+    "operation": "ratio",
+    "value": 62.971181556195965,
+    "format": ".2f",
+    "rendered": "62.97"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sealed_state/dim",
+    "raw": 8192,
+    "format": "d",
+    "rendered": "8192"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/N_flow",
+    "raw": 64,
+    "format": "d",
+    "rendered": "64"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/protocol/B_rollout_steps",
+    "raw": 1000,
+    "format": "d",
+    "rendered": "1000"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/rollout_fp64/1000/max_energy_ratio",
+    "raw": 0.12584259047468377,
+    "format": ".6f",
+    "rendered": "0.125843"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/finite_fraction",
+    "raw": 0.9306640625,
+    "format": "pct",
+    "rendered": "93.066%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointers": [
+      "/geometry_ood/holdout_Q_identity",
+      "/geometry_ood/holdout_Q_compiled"
+    ],
+    "raw": [
+      2481242.2866270705,
+      1381603.6054481808
+    ],
+    "operation": "improvement_pct",
+    "value": 44.31806950516336,
+    "format": ".3f",
+    "rendered": "44.318"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sources/splits/train/tokens",
+    "raw": 8192,
+    "format": "d",
+    "rendered": "8192"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sources/splits/validation/tokens",
+    "raw": 2048,
+    "format": "d",
+    "rendered": "2048"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sources/splits/test/tokens",
+    "raw": 4096,
+    "format": "d",
+    "rendered": "4096"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sources/context_tokens",
+    "raw": 128,
+    "format": "d",
+    "rendered": "128"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sealed_state/dim",
+    "raw": 8192,
+    "format": "d",
+    "rendered": "8192"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/N_flow",
+    "raw": 64,
+    "format": "d",
+    "rendered": "64"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/protocol/A_rollout_initial_states",
+    "raw": 16,
+    "format": "d",
+    "rendered": "16"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/protocol/A_steps",
+    "raw": 2000,
+    "format": "d",
+    "rendered": "2000"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/protocol/B_optimizer_steps_per_model",
+    "raw": 500,
+    "format": "d",
+    "rendered": "500"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/protocol/B_training_batch_trajectories",
+    "raw": 128,
+    "format": "d",
+    "rendered": "128"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/elapsed_seconds",
+    "raw": 137.05313723700002,
+    "format": ".3f",
+    "rendered": "137.053"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/elapsed_seconds",
+    "raw": 352.649198511,
+    "format": ".3f",
+    "rendered": "352.649"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rk4_blowup_step",
+    "raw": 367,
+    "format": "d",
+    "rendered": "367"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/rk4/last_finite_max_energy_ratio",
+    "raw": 3.315523877571232e+297,
+    "format": ".4e",
+    "rendered": "3.3155e+297"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_A/A3/aligned_0.2/cayley_fine_step/blowup_step",
+    "raw": 364,
+    "format": "d",
+    "rendered": "364"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/all_steps_fp64/all_steps_max_ratio",
+    "raw": 1.0,
+    "format": ".1f",
+    "rendered": "1.0"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/section_B/models/euclidean_mlp_spectral_norm/rollout_fp64/1000/median_energy_ratio",
+    "raw": 3.8347755523990926e+39,
+    "format": ".4e",
+    "rendered": "3.8348e+39"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_FINAL_V1_2_2_RECEIPT.json",
+    "json_pointer": "/section_B/models/sovereign_4d_canonical/accuracy/four_step/relative_l2",
+    "raw": 0.15706544357104127,
+    "format": "pct",
+    "rendered": "15.707%"
+  },
+  {
+    "receipt": "NI_4D_UNIVERSE_SOVEREIGN_PUBLICATION_V1_3_RECEIPT.json",
+    "json_pointer": "/sealed_state/bytes",
+    "raw": 538379104,
+    "format": "d",
+    "rendered": "538379104"
+  }
+]

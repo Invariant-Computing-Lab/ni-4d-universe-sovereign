@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+generated/
+reproduction/
+hf_cache/
+.env
+NI_ACTIVE_CALL.json
+*.aux
+*.log.tmp

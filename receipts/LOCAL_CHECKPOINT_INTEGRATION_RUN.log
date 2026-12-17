@@ -1,0 +1,9 @@
+publication_model_done sovereign_4d_canonical best 1 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 0.10190501809120178, 'max_energy_ratio': 0.12767021358013153, 'median_scope': 'finite survivors only'} seconds 1.489426400999946
+publication_model_done sovereign_4d_flat best 1 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 0.09701377153396606, 'max_energy_ratio': 0.13289599120616913, 'median_scope': 'finite survivors only'} seconds 0.7262407090001943
+publication_model_done sovereign_pca64_cayley best 21 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 0.16535747051239014, 'max_energy_ratio': 0.1655483990907669, 'median_scope': 'finite survivors only'} seconds 0.7288585119995332
+publication_model_done euclidean_mlp_matched best 1 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 1.17090904712677, 'max_energy_ratio': 1.5981857776641846, 'median_scope': 'finite survivors only'} seconds 0.11146740200001659
+publication_model_done euclidean_mlp_spectral_norm best 21 events 0 1000 {'finite_fraction': 0.0, 'median_energy_ratio': None, 'max_energy_ratio': 'INF', 'median_scope': 'finite survivors only'} seconds 0.13482992100034608
+publication_model_done euclidean_pca64_mlp best 21 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 4433.408203125, 'max_energy_ratio': 15454.8876953125, 'median_scope': 'finite survivors only'} seconds 0.11431028700008028
+publication_model_done sovereign_4d_B0_only best 21 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 0.10865012556314468, 'max_energy_ratio': 0.1297379434108734, 'median_scope': 'finite survivors only'} seconds 0.7135434000001624
+publication_model_done sovereign_4d_W_only best 1 events 0 1000 {'finite_fraction': 1.0, 'median_energy_ratio': 0.10172067582607269, 'max_energy_ratio': 0.1268097162246704, 'median_scope': 'finite survivors only'} seconds 0.7116851649998353
+8-model checkpoint integration PASS

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the research article and the exact release."
+title: "NI 4D Universe Sovereign"
+type: software
+authors:
+  - family-names: "Yıldırım"
+    given-names: Emirhan
+    affiliation: "Invariant Computing Lab"
+    orcid: "https://orcid.org/0009-0002-5884-3660"
+version: 1.0.0
+license: Apache-2.0
+preferred-citation:
+  type: unpublished
+  title: "A Sovereign Four-Dimensional Physical Operator for Autonomous Neural Dynamics: Energy Stability, Gauge Covariance, and Falsification on Real Transformer Trajectories"
+  authors:
+    - family-names: "Yıldırım"
+      given-names: Emirhan
+      orcid: "https://orcid.org/0009-0002-5884-3660"
+  year: 2026

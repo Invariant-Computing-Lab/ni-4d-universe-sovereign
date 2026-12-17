@@ -1,0 +1,310 @@
+{
+  "normal": {
+    "sovereign_4d_canonical": {
+      "dof": 2058,
+      "l2_8_step": 0.06976185409521317,
+      "l2_4_step_depth_ood": 0.052112242470693376,
+      "energy_fraction_test": 0.1251733211200567,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.1901300847530365,
+        "max_energy_ratio": 0.23172339797019958,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.19010683284502045,
+        "max_energy_ratio": 0.23170102388325495,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "sovereign_4d_flat": {
+      "dof": 2058,
+      "l2_8_step": 0.07047777604289474,
+      "l2_4_step_depth_ood": 0.052799798623561614,
+      "energy_fraction_test": 0.12487777044138483,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.17656771838665009,
+        "max_energy_ratio": 0.2625387907028198,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.17654281157115692,
+        "max_energy_ratio": 0.2625134959598214,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "sovereign_pca64_cayley": {
+      "dof": 2057,
+      "l2_8_step": 0.07342654965406248,
+      "l2_4_step_depth_ood": 0.04964519201161334,
+      "energy_fraction_test": 0.1302976948563017,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.3033778965473175,
+        "max_energy_ratio": 0.3048517107963562,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.30330721944447836,
+        "max_energy_ratio": 0.3048318912360805,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "euclidean_mlp_matched": {
+      "dof": 2058,
+      "l2_8_step": 0.06625547845250321,
+      "l2_4_step_depth_ood": 0.05270010180368883,
+      "energy_fraction_test": 0.1251733211200567,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 1013.6262817382812,
+        "max_energy_ratio": 49453.3359375,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 1013.6225196597657,
+        "max_energy_ratio": 49453.383092903125,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "euclidean_mlp_spectral_norm": {
+      "dof": 2058,
+      "l2_8_step": 0.10269373141284567,
+      "l2_4_step_depth_ood": 0.06600616568543531,
+      "energy_fraction_test": 0.1251733211200567,
+      "fp32_1000": {
+        "finite_fraction": 0.825439453125,
+        "median_energy_ratio": 1.4467631153810215e+32,
+        "max_energy_ratio": "INF",
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 1.421722920233298e+33,
+        "max_energy_ratio": 2.263773127867967e+43,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "euclidean_pca64_mlp": {
+      "dof": 2058,
+      "l2_8_step": 0.063075721302633,
+      "l2_4_step_depth_ood": 0.052896075852032494,
+      "energy_fraction_test": 0.1302976948563017,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 344625.59375,
+        "max_energy_ratio": 14445375.0,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 344626.9752728501,
+        "max_energy_ratio": 14445380.988643166,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "sovereign_4d_B0_only": {
+      "dof": 138,
+      "l2_8_step": 0.06911920960152615,
+      "l2_4_step_depth_ood": 0.0518769555068428,
+      "energy_fraction_test": 0.1251733211200567,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.18729349970817566,
+        "max_energy_ratio": 0.23210538923740387,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.18726513731740185,
+        "max_energy_ratio": 0.2320819351004864,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "sovereign_4d_W_only": {
+      "dof": 2057,
+      "l2_8_step": 0.06976178771964317,
+      "l2_4_step_depth_ood": 0.05211224207831584,
+      "energy_fraction_test": 0.1251733211200567,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.19014786183834076,
+        "max_energy_ratio": 0.2317384034395218,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.1901176081679692,
+        "max_energy_ratio": 0.2317031428997901,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    }
+  },
+  "stiff": {
+    "sovereign_4d_canonical": {
+      "dof": 2058,
+      "l2_8_step": 0.07061952111463156,
+      "l2_4_step_depth_ood": 0.052120760484115194,
+      "energy_fraction_test": 0.12303678469123665,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.0989888459444046,
+        "max_energy_ratio": 0.14963679015636444,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.09898858045912008,
+        "max_energy_ratio": 0.1496259161302071,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 1
+    },
+    "sovereign_4d_flat": {
+      "dof": 2058,
+      "l2_8_step": 0.07351721652245177,
+      "l2_4_step_depth_ood": 0.051840568190883625,
+      "energy_fraction_test": 0.1211021117884694,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.10831128805875778,
+        "max_energy_ratio": 0.30123236775398254,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.10831005658379683,
+        "max_energy_ratio": 0.30127426073016783,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 1
+    },
+    "sovereign_pca64_cayley": {
+      "dof": 2057,
+      "l2_8_step": 0.0693122771370432,
+      "l2_4_step_depth_ood": 0.049765623264461045,
+      "energy_fraction_test": 0.12915466681722923,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.1628635823726654,
+        "max_energy_ratio": 0.16287432610988617,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.16285883901900558,
+        "max_energy_ratio": 0.16286526823031636,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 1
+    },
+    "euclidean_mlp_matched": {
+      "dof": 2058,
+      "l2_8_step": 0.06887437893492868,
+      "l2_4_step_depth_ood": 0.053988668591753206,
+      "energy_fraction_test": 0.12303678469123665,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 2498.379150390625,
+        "max_energy_ratio": 2358822.0,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 2498.387336449175,
+        "max_energy_ratio": 2358818.758357562,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 425
+    },
+    "euclidean_mlp_spectral_norm": {
+      "dof": 2058,
+      "l2_8_step": 0.16507957358034916,
+      "l2_4_step_depth_ood": 0.09117765071094601,
+      "energy_fraction_test": 0.12303678469123665,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 5341430708961280.0,
+        "max_energy_ratio": 5.298344391646939e+25,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 5339222423121801.0,
+        "max_energy_ratio": 5.298270745098235e+25,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "euclidean_pca64_mlp": {
+      "dof": 2058,
+      "l2_8_step": 0.06791390710912812,
+      "l2_4_step_depth_ood": 0.05202226435523167,
+      "energy_fraction_test": 0.12915466681722923,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 622.4907836914062,
+        "max_energy_ratio": 49637.3046875,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 622.4899880919361,
+        "max_energy_ratio": 49637.18319535864,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 500
+    },
+    "sovereign_4d_B0_only": {
+      "dof": 138,
+      "l2_8_step": 0.06959920229559244,
+      "l2_4_step_depth_ood": 0.0532188344962873,
+      "energy_fraction_test": 0.12303678469123665,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.13831208646297455,
+        "max_energy_ratio": 0.16921600699424744,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.13827906776336618,
+        "max_energy_ratio": 0.1692013514766438,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 325
+    },
+    "sovereign_4d_W_only": {
+      "dof": 2057,
+      "l2_8_step": 0.07060550656698997,
+      "l2_4_step_depth_ood": 0.05208444040796504,
+      "energy_fraction_test": 0.12303678469123665,
+      "fp32_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.09901067614555359,
+        "max_energy_ratio": 0.14952106773853302,
+        "median_scope": "finite survivors only"
+      },
+      "fp64_1000": {
+        "finite_fraction": 1.0,
+        "median_energy_ratio": 0.09901078256320978,
+        "max_energy_ratio": 0.1495112431727563,
+        "median_scope": "finite survivors only"
+      },
+      "best_step": 1
+    }
+  }
+}

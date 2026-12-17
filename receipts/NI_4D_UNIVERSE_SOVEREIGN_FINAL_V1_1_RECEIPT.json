@@ -1,0 +1,658 @@
+{
+  "schema": "ni-4d-universe/sovereign-final/v1.1",
+  "build": "NI-4D-UNIVERSE-SOVEREIGN-FINAL-V1.1",
+  "request_id": "0aafa80a463b4fccaee1578a9398021f",
+  "execution": "MODAL_SOVEREIGN_FINAL_V1_1_GPU",
+  "app": "ni-4d-universe-sovereign-final",
+  "volume": "ni-4d-universe-vol",
+  "recovery": false,
+  "scientific_pass": false,
+  "epistemic_scope": "Numerical tests on a finite 8192-dimensional lattice and its 64-mode projections, and on real OLMoE modal trajectories. A2 provides a coercivity counterexample, A3 finite-step RK4 divergence, not proof of a continuous singularity or universal structural necessity. Gauge OOD contrasts transported with deliberately frozen projection; it does not exclude equivariant Euclidean architectures. No continuous infinite-dimensional Millennium proof or full 16-layer LLM PPL equivalence is claimed.",
+  "timeout_seconds": 420,
+  "full_model_training_steps": 0,
+  "stage": "completed",
+  "elapsed_seconds": 86.335717963,
+  "source_sha256_before": {
+    "universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b"
+  },
+  "sealed_state": {
+    "sha256": "b5c347e4f814077918f5c65467327fbd5e755c55b1adafc4a058474f5c692e65",
+    "bytes": 538379104,
+    "dim": 8192,
+    "eigen_action_error": 2.266173087105115e-15,
+    "orthogonality_error": 3.653716263527199e-15,
+    "local_fixture": false,
+    "recomputed_spectrum": false
+  },
+  "M2": {
+    "n": 4,
+    "spacing": "1.0",
+    "width": ".55",
+    "omega": "85.7",
+    "prime_power_count": 56,
+    "dps": [
+      45,
+      55
+    ],
+    "min_eigenvalue_mp": "0.031527940174391537485452210350143898129821714430370314134777238469",
+    "relative_45_55_difference": "6.590983943338052839151940440641800669760179433586147268382635951e-44",
+    "relative_eigenvalue_difference": "2.3464078743239575139707905137044792802858256113593218563681465465e-42",
+    "trace_normalization": 0.7505490476402578,
+    "min_eigenvalue": 0.38685949623939087,
+    "max_eigenvalue": 1.4577129109541516,
+    "condition": 3.7680680586217545,
+    "cholesky_relative_error": 1.0223009581374405e-16,
+    "positive": true,
+    "no_loading_or_clipping": true,
+    "sealed_metric_error": 0.0
+  },
+  "protocol": {
+    "A_rollout_initial_states": 16,
+    "A3_aligned_initial_states": 1,
+    "A3_random_initial_states": 16,
+    "A_steps": 2000,
+    "A_dt": 0.05,
+    "B_optimizer_steps_per_model": 350,
+    "B_training_batch_trajectories": 128,
+    "B_rollout_initial_states": 4096,
+    "no_retraction_or_clipping": true
+  },
+  "sources": {
+    "model": "allenai/OLMoE-1B-7B-0125",
+    "revision": "9b0c1aa87e34a20052389dce1f0cf01da783f654",
+    "dataset": "Salesforce/wikitext",
+    "dataset_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+    "splits": {
+      "train": {
+        "tokens": 8192,
+        "sha256": "0120e593bc4e87dd8b123587010d8ad72c02a3dc3823f8196d3116ad68e68bb3"
+      },
+      "validation": {
+        "tokens": 2048,
+        "sha256": "6421970422459cadfad72af3982fa9fe8c2a8be8e6569b1e06ea193c7b77d252"
+      },
+      "test": {
+        "tokens": 4096,
+        "sha256": "cd1b1628a49d18b48e1d278a3642ab8c04410a5a1f06518015f8aebe8fdfaf59"
+      }
+    },
+    "safetensors": {
+      "model-00001-of-00006.safetensors": {
+        "bytes": 4993992240,
+        "expected_sha256": "df5a700fa91fd94e9d1a7ae523c5ae055f5879778a02ea19758edd37089da1ca",
+        "cached_blob_id": "df5a700fa91fd94e9d1a7ae523c5ae055f5879778a02ea19758edd37089da1ca",
+        "full_byte_rehash": false
+      },
+      "model-00002-of-00006.safetensors": {
+        "bytes": 4992966080,
+        "expected_sha256": "5f299f21e6de71f5334e937fd51a083bab8cffe55682488219e4082d9558fdba",
+        "cached_blob_id": "5f299f21e6de71f5334e937fd51a083bab8cffe55682488219e4082d9558fdba",
+        "full_byte_rehash": false
+      },
+      "model-00003-of-00006.safetensors": {
+        "bytes": 4992966080,
+        "expected_sha256": "4491eb552fd917a6777260f75c88e714f3174fbba7dd69d44b97c4124ddcd56b",
+        "cached_blob_id": "4491eb552fd917a6777260f75c88e714f3174fbba7dd69d44b97c4124ddcd56b",
+        "full_byte_rehash": false
+      },
+      "model-00004-of-00006.safetensors": {
+        "bytes": 4992966416,
+        "expected_sha256": "7aeea413752cd17a8e7c343aa436594a8158d279817e4993aa5df4b7c7cfdf22",
+        "cached_blob_id": "7aeea413752cd17a8e7c343aa436594a8158d279817e4993aa5df4b7c7cfdf22",
+        "full_byte_rehash": false
+      },
+      "model-00005-of-00006.safetensors": {
+        "bytes": 4992966680,
+        "expected_sha256": "18c7f749af753359e10c33a9c5deec688b7155f7c01052937806cd351c52cc38",
+        "cached_blob_id": "18c7f749af753359e10c33a9c5deec688b7155f7c01052937806cd351c52cc38",
+        "full_byte_rehash": false
+      },
+      "model-00006-of-00006.safetensors": {
+        "bytes": 2711184968,
+        "expected_sha256": "299009ba118f5e918de33573a316ad3d3b9236651986fb1a14dc894f55269e67",
+        "cached_blob_id": "299009ba118f5e918de33573a316ad3d3b9236651986fb1a14dc894f55269e67",
+        "full_byte_rehash": false
+      }
+    },
+    "zero_synthetic_production_inputs": true,
+    "context_tokens": 128,
+    "prefix_policy": "one preceding token or EOS",
+    "captured_hidden_layers": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "capture_dtype": "BF16 actual native OLMoE; promoted to FP64",
+    "full_model_training_steps": 0,
+    "early_exit": "pre-hook of decoder layer 8; exact H[4..8], no logits needed"
+  },
+  "geometry_validation": {
+    "train_Q_identity": 343927.1753039577,
+    "train_Q_compiled": 144751.00387589465,
+    "holdout_Q_identity": 108946.77148284556,
+    "holdout_Q_compiled": 45362.21256071802,
+    "holonomy_rms": 0.27212996645910653,
+    "orthogonality_error": 7.327471962526033e-15
+  },
+  "geometry_test": {
+    "holdout_Q_identity": 172843.36823526362,
+    "holdout_Q_compiled": 72540.89241795955
+  },
+  "physics": {
+    "canonical": {
+      "eigen_action_error": 2.7957691972916747e-15,
+      "max_eigenpair_relative_residual": 2.1612597591443896e-14,
+      "orthogonality_error": 7.770016326094387e-15,
+      "L_min": 1.3239831459057136,
+      "lower_bound": 1.2335875257179514,
+      "beta": 137.0297087691675,
+      "pass_": true,
+      "tensor_energy_error_fp64": 1.4338535114869283e-18,
+      "tensor_extraction_relative_error": 6.432028385501619e-16,
+      "stored_bf16_tensor_energy_fp64": 1.0309116583109006e-18,
+      "tensor_gauge_error": 6.72771725464496e-16,
+      "chart_gauge_error": 2.513900800979232e-15,
+      "bf16_contraction_energy_error": 9.776733425106608e-06,
+      "nonzero_B_norm": 56.46268573351011
+    },
+    "ablation_flat": {
+      "eigen_action_error": 2.7982546987482643e-15,
+      "max_eigenpair_relative_residual": 2.5064633671232762e-14,
+      "orthogonality_error": 7.166100248375938e-15,
+      "L_min": 1.2335875257179523,
+      "lower_bound": 1.2335875257179514,
+      "beta": 151.58532539045336,
+      "pass_": true,
+      "tensor_energy_error_fp64": 1.2497523361692374e-18,
+      "tensor_extraction_relative_error": 7.264097428882312e-16,
+      "stored_bf16_tensor_energy_fp64": 1.0053682677319139e-18,
+      "tensor_gauge_error": 6.729082544875386e-16,
+      "chart_gauge_error": 2.48713849436407e-15,
+      "bf16_contraction_energy_error": 9.672752493682481e-06,
+      "nonzero_B_norm": 67.41320971838506
+    }
+  },
+  "N_flow": 64,
+  "section_A": {
+    "A0": {
+      "physics": {
+        "eigen_action_error": 2.7957691972916747e-15,
+        "max_eigenpair_relative_residual": 2.1612597591443896e-14,
+        "orthogonality_error": 7.770016326094387e-15,
+        "L_min": 1.3239831459057136,
+        "lower_bound": 1.2335875257179514,
+        "beta": 137.0297087691675,
+        "pass_": true,
+        "tensor_energy_error_fp64": 1.4338535114869283e-18,
+        "tensor_extraction_relative_error": 6.432028385501619e-16,
+        "stored_bf16_tensor_energy_fp64": 1.0309116583109006e-18,
+        "tensor_gauge_error": 6.72771725464496e-16,
+        "chart_gauge_error": 2.513900800979232e-15,
+        "bf16_contraction_energy_error": 9.776733425106608e-06,
+        "nonzero_B_norm": 56.46268573351011
+      },
+      "energy_on_test": 2.270781421731758e-18,
+      "inviscid": {
+        "dt": 0.05,
+        "nu": 0.0,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "max_energy_ratio": 1.0000000003345886,
+        "last_finite_max_energy_ratio": 1.0000000003345886,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 0.10389242999068526,
+        "max_step_energy_increase_over_initial": 2.141843791094966e-05,
+        "final_energy_ratio": 1.0000000000245632,
+        "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+      },
+      "viscous": {
+        "dt": 0.05,
+        "nu": 0.035,
+        "requested_steps": 2000,
+        "completed_steps": 2000,
+        "blew_up": false,
+        "blowup_step": null,
+        "max_energy_ratio": 1.0,
+        "last_finite_max_energy_ratio": 1.0,
+        "first_ratio_gt_1e6": null,
+        "max_relative_energy_drift": 0.9999877856358942,
+        "max_step_energy_increase_over_initial": 0.0,
+        "final_energy_ratio": 1.5095083284527077e-05,
+        "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+      },
+      "pass_": false
+    },
+    "A1": {
+      "min_eigenvalue": -0.38685949623939087,
+      "quadratic_energy": -0.3868594962393914,
+      "cholesky_info": 4,
+      "universe_error": "nonpositive Weil metric",
+      "pass_": true
+    },
+    "A2": {
+      "canonical": {
+        "round_trip_max_error": 6.328271240363392e-15,
+        "relative_self_adjoint_error": 3.229018858479129e-17,
+        "L_min": 1.323983145905714,
+        "L_min_kind": "Rayleigh-Ritz upper estimate (verified actual L matvec)",
+        "ritz_residual": 2.1291750451347507e-08,
+        "lanczos_steps": 160,
+        "lam_lower": 1.2335875257179514,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "flat": {
+        "round_trip_max_error": 0.0,
+        "relative_self_adjoint_error": 1.458233422585727e-17,
+        "L_min": 1.2335875257179516,
+        "L_min_kind": "Rayleigh-Ritz upper estimate (verified actual L matvec)",
+        "ritz_residual": 3.767201619617333e-09,
+        "lanczos_steps": 160,
+        "lam_lower": 1.2335875257179514,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "eps_0.05": {
+        "round_trip_max_error": 0.08108563187968332,
+        "relative_self_adjoint_error": 3.333978752856745e-17,
+        "L_min": 1.3247830973443107,
+        "L_min_kind": "Rayleigh-Ritz upper estimate (verified actual L matvec)",
+        "ritz_residual": 2.692102362342164e-08,
+        "lanczos_steps": 160,
+        "lam_lower": 1.2335875257179514,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "eps_0.25": {
+        "round_trip_max_error": 0.4374625407680359,
+        "relative_self_adjoint_error": 3.7020508235971266e-17,
+        "L_min": 1.3222616804021314,
+        "L_min_kind": "Rayleigh-Ritz upper estimate (verified actual L matvec)",
+        "ritz_residual": 8.223048904909776e-08,
+        "lanczos_steps": 160,
+        "lam_lower": 1.2335875257179514,
+        "lower_bound_broken": false,
+        "non_self_adjoint": false
+      },
+      "scale_1.25": {
+        "round_trip_max_error": 0.5625000000000095,
+        "relative_self_adjoint_error": 4.975863110498064e-17,
+        "L_min": 0.7538768195096088,
+        "L_min_kind": "Rayleigh-Ritz upper estimate (verified actual L matvec)",
+        "ritz_residual": 1.6521996639026632e-08,
+        "lanczos_steps": 160,
+        "lam_lower": 1.2335875257179514,
+        "lower_bound_broken": true,
+        "non_self_adjoint": false
+      },
+      "pass_": true,
+      "identity": "Reverse links are A^T; self-adjointness does not require orthogonality."
+    },
+    "A3": {
+      "aligned_0.05": {
+        "energy_error": 0.000885540242124608,
+        "rollout": {
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "max_energy_ratio": 1.0946884288331011,
+          "last_finite_max_energy_ratio": 1.0946884288331011,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 0.09468842883310113,
+          "max_step_energy_increase_over_initial": 0.000426611614060001,
+          "final_energy_ratio": 1.0946884288331011,
+          "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+        }
+      },
+      "aligned_0.2": {
+        "energy_error": 0.0035421401359534113,
+        "rollout": {
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "max_energy_ratio": 1.4721181516065258,
+          "last_finite_max_energy_ratio": 1.4721181516065258,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 0.4721181516065258,
+          "max_step_energy_increase_over_initial": 0.0018221114112205183,
+          "final_energy_ratio": 1.4721181516065258,
+          "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+        }
+      },
+      "random_0.05": {
+        "energy_error": 1.0208882676050775e-05,
+        "rollout": {
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "max_energy_ratio": 1.0017664506014734,
+          "last_finite_max_energy_ratio": 1.0017664506014734,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 0.6900625004844811,
+          "max_step_energy_increase_over_initial": 7.593935561924384e-06,
+          "final_energy_ratio": 0.9965028360043588,
+          "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+        }
+      },
+      "random_0.2": {
+        "energy_error": 4.083529053780703e-05,
+        "rollout": {
+          "dt": 0.05,
+          "nu": 0.0,
+          "requested_steps": 2000,
+          "completed_steps": 2000,
+          "blew_up": false,
+          "blowup_step": null,
+          "max_energy_ratio": 1.0072039171241052,
+          "last_finite_max_energy_ratio": 1.0072039171241052,
+          "first_ratio_gt_1e6": null,
+          "max_relative_energy_drift": 0.926155836123906,
+          "max_step_energy_increase_over_initial": 3.0755662157089054e-05,
+          "final_energy_ratio": 0.9867527036272845,
+          "scope": "Numerical RK4 divergence only; not proof of continuous finite-time singularity."
+        }
+      },
+      "pass_": false
+    }
+  },
+  "section_B": {
+    "models": {
+      "sovereign_4d_canonical": {
+        "dof": 131041,
+        "train_RMS": 0.18446625881241627,
+        "history": [
+          {
+            "step": 1,
+            "train_mse": 0.47687894105911255,
+            "validation_mse": 0.09802748262882233
+          },
+          {
+            "step": 100,
+            "train_mse": 0.0035775923170149326,
+            "validation_mse": 0.01881331205368042
+          },
+          {
+            "step": 200,
+            "train_mse": 794.7020263671875,
+            "validation_mse": 251.82215881347656
+          },
+          {
+            "step": 350,
+            "train_mse": 196725312.0,
+            "validation_mse": 60006868.0
+          }
+        ],
+        "accuracy": {
+          "one_step": {
+            "relative_l2": 9356.607182031268,
+            "cosine": 0.03842146515746597,
+            "max_row_relative_l2": 40224.92406650721,
+            "min_row_cosine": -0.0824997752670792,
+            "pass_": false
+          },
+          "four_step": {
+            "relative_l2": "NaN",
+            "cosine": "NaN",
+            "max_row_relative_l2": "NaN",
+            "min_row_cosine": "NaN",
+            "pass_": false
+          }
+        },
+        "rollout": {
+          "50": {
+            "finite_fraction": 0.98828125,
+            "median_energy_ratio": 0.8568595051765442,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          },
+          "200": {
+            "finite_fraction": 0.98828125,
+            "median_energy_ratio": 0.5404981374740601,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          },
+          "500": {
+            "finite_fraction": 0.98828125,
+            "median_energy_ratio": 0.21500493586063385,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          }
+        },
+        "gauge_ood_relative_error": 3.847826733011675e-16
+      },
+      "sovereign_4d_flat": {
+        "dof": 131041,
+        "train_RMS": 0.013907533899786063,
+        "history": [
+          {
+            "step": 1,
+            "train_mse": 0.31931281089782715,
+            "validation_mse": 0.36591291427612305
+          },
+          {
+            "step": 100,
+            "train_mse": 0.2756606638431549,
+            "validation_mse": 0.35409361124038696
+          },
+          {
+            "step": 200,
+            "train_mse": 0.26903054118156433,
+            "validation_mse": 0.39260363578796387
+          },
+          {
+            "step": 350,
+            "train_mse": 0.2676914632320404,
+            "validation_mse": 33.743003845214844
+          }
+        ],
+        "accuracy": {
+          "one_step": {
+            "relative_l2": 0.6452803349104004,
+            "cosine": 0.7786104436885257,
+            "max_row_relative_l2": 5.71051373311945,
+            "min_row_cosine": -0.1950243312785006,
+            "pass_": false
+          },
+          "four_step": {
+            "relative_l2": 0.8719131114843558,
+            "cosine": 0.49974673156637195,
+            "max_row_relative_l2": 8.69110723857712,
+            "min_row_cosine": -0.32383484108234123,
+            "pass_": false
+          }
+        },
+        "rollout": {
+          "50": {
+            "finite_fraction": 1.0,
+            "median_energy_ratio": 0.84398353099823,
+            "max_energy_ratio": 2.6684072017669678,
+            "median_scope": "finite survivors only"
+          },
+          "200": {
+            "finite_fraction": 1.0,
+            "median_energy_ratio": 0.5051032304763794,
+            "max_energy_ratio": 1.019979476928711,
+            "median_scope": "finite survivors only"
+          },
+          "500": {
+            "finite_fraction": 1.0,
+            "median_energy_ratio": 0.18107175827026367,
+            "max_energy_ratio": 0.34734907746315,
+            "median_scope": "finite survivors only"
+          }
+        },
+        "gauge_ood_relative_error": 4.348271830970201e-16
+      },
+      "euclidean_mlp_matched": {
+        "dof": 131041,
+        "train_RMS": 0.18446625881241627,
+        "history": [
+          {
+            "step": 1,
+            "train_mse": 0.004150687716901302,
+            "validation_mse": 0.08248507976531982
+          },
+          {
+            "step": 100,
+            "train_mse": 0.0018643751973286271,
+            "validation_mse": 0.016537528485059738
+          },
+          {
+            "step": 200,
+            "train_mse": 0.002507811412215233,
+            "validation_mse": 0.017321521416306496
+          },
+          {
+            "step": 350,
+            "train_mse": 0.0021412514615803957,
+            "validation_mse": 0.016315732151269913
+          }
+        ],
+        "accuracy": {
+          "one_step": {
+            "relative_l2": 0.0665666248200528,
+            "cosine": 0.9977820510256541,
+            "max_row_relative_l2": 1.7509584053550737,
+            "min_row_cosine": 0.08276749778781543,
+            "pass_": false
+          },
+          "four_step": {
+            "relative_l2": 0.13342337796989825,
+            "cosine": 0.9910600379918536,
+            "max_row_relative_l2": 1.3384262611371271,
+            "min_row_cosine": 0.06690263910090243,
+            "pass_": false
+          }
+        },
+        "rollout": {
+          "50": {
+            "finite_fraction": 1.0,
+            "median_energy_ratio": 41730.0234375,
+            "max_energy_ratio": 8392454.0,
+            "median_scope": "finite survivors only"
+          },
+          "200": {
+            "finite_fraction": 1.0,
+            "median_energy_ratio": 5.215010814489393e+32,
+            "max_energy_ratio": 3.2559526438699558e+35,
+            "median_scope": "finite survivors only"
+          },
+          "500": {
+            "finite_fraction": 0.0,
+            "median_energy_ratio": null,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          }
+        },
+        "gauge_ood_relative_error": 0.8608717551226048
+      },
+      "euclidean_quadratic_unconstrained": {
+        "dof": 131041,
+        "train_RMS": 0.18446625881241627,
+        "history": [
+          {
+            "step": 1,
+            "train_mse": 0.004150687716901302,
+            "validation_mse": 37.246131896972656
+          },
+          {
+            "step": 100,
+            "train_mse": 0.025718193501234055,
+            "validation_mse": 0.047850191593170166
+          },
+          {
+            "step": 200,
+            "train_mse": 36.09090805053711,
+            "validation_mse": 1.6198843717575073
+          },
+          {
+            "step": 350,
+            "train_mse": 0.09007824957370758,
+            "validation_mse": 0.21492163836956024
+          }
+        ],
+        "accuracy": {
+          "one_step": {
+            "relative_l2": 0.296247786043827,
+            "cosine": 0.9551148776521053,
+            "max_row_relative_l2": 3.5343976414129274,
+            "min_row_cosine": -0.03359934441289026,
+            "pass_": false
+          },
+          "four_step": {
+            "relative_l2": 1869002.3823809596,
+            "cosine": -0.4259659132979828,
+            "max_row_relative_l2": 4646090.309512884,
+            "min_row_cosine": -0.5167823577846882,
+            "pass_": false
+          }
+        },
+        "rollout": {
+          "50": {
+            "finite_fraction": 0.9755859375,
+            "median_energy_ratio": 57.09455108642578,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          },
+          "200": {
+            "finite_fraction": 0.0,
+            "median_energy_ratio": null,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          },
+          "500": {
+            "finite_fraction": 0.0,
+            "median_energy_ratio": null,
+            "max_energy_ratio": "INF",
+            "median_scope": "finite survivors only"
+          }
+        },
+        "gauge_ood_relative_error": 0.8641693820913109
+      }
+    },
+    "matched_dof": true,
+    "sovereign_stable": false,
+    "gauge_pass": true,
+    "optimizer_steps_per_model": 350,
+    "training_dtype": "torch.float32",
+    "tf32": false,
+    "scope": "64-mode main operators only; four learned shared transitions, train-only RMS, all 4096 test states; each sovereign chart is transported for gauge OOD, Euclidean projection intentionally frozen."
+  },
+  "gates": {
+    "locked_sources": true,
+    "real_model_and_tokens": true,
+    "A0": false,
+    "A1": true,
+    "A2": true,
+    "A3": false,
+    "geometry": true,
+    "matched_dof": true,
+    "sovereign_stable": false,
+    "gauge_ood": true
+  },
+  "source_sha256_after": {
+    "universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b"
+  },
+  "sealed_state_rehash_verified": true,
+  "source_rehash_verified": true,
+  "status": "COMPLETED",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch_version": "2.5.1+cu124"
+}

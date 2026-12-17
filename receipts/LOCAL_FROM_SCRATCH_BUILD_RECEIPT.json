@@ -1,0 +1,320 @@
+{
+  "status": "PASS",
+  "historical_sealed_replay": false,
+  "recomputed_spectrum": true,
+  "dim": 256,
+  "N_flow": 16,
+  "device": "cpu",
+  "torch_version": "2.10.0+cpu",
+  "state_sha256": "05dfbe0f0fd11c64ec2db6fbb380aa20366461d3e0d57e071c13af7dec58162a",
+  "state_bytes": 568112,
+  "checks": {
+    "M2": true,
+    "V43": true,
+    "spectrum": true,
+    "M4": true,
+    "gauge": true,
+    "cayley": true
+  },
+  "M2": {
+    "n": 4,
+    "spacing": "1.0",
+    "width": ".55",
+    "omega": "85.7",
+    "prime_power_count": 56,
+    "dps": [
+      45,
+      55
+    ],
+    "min_eigenvalue_mp": "0.031527940174391537485452210350143898129821714430370314134777238469",
+    "relative_45_55_difference": "6.590983943338052839151940440641800669760179433586147268382635951e-44",
+    "relative_eigenvalue_difference": "2.3464078743239575139707905137044792802858256113593218563681465465e-42",
+    "trace_normalization": 0.7505490476402578,
+    "min_eigenvalue": 0.3868594962393911,
+    "max_eigenvalue": 1.4577129109541516,
+    "condition": 3.7680680586217528,
+    "cholesky_relative_error": 5.561918533263352e-17,
+    "positive": true,
+    "no_loading_or_clipping": true
+  },
+  "connection_fit": {
+    "train_Q_before": 95.76030896185652,
+    "train_Q_after": 0.0002865416496736212,
+    "holdout_Q_before": 94.63411217904263,
+    "holdout_Q_after": 0.00029305797398198263,
+    "holonomy_before": 2.0562063361569267,
+    "holonomy_after": 0.018382320793994922,
+    "truth_holonomy": 0.018367027046005274,
+    "connection_truth_error_before": 0.5754269608502558,
+    "connection_truth_error_after": 0.0001123627862937401,
+    "orthogonality_error": 1.7763568394002505e-15,
+    "history": [
+      {
+        "step": 1,
+        "train_Q": 43.65222076346488,
+        "holdout_Q": 43.13080806861107,
+        "holonomy": 1.4882858152815022
+      },
+      {
+        "step": 2,
+        "train_Q": 19.07937402167773,
+        "holdout_Q": 18.849882334191935,
+        "holonomy": 1.016333999472001
+      },
+      {
+        "step": 3,
+        "train_Q": 8.180354005687576,
+        "holdout_Q": 8.081803829387551,
+        "holonomy": 0.6753516033334852
+      },
+      {
+        "step": 4,
+        "train_Q": 3.478078257908522,
+        "holdout_Q": 3.4362584469953834,
+        "holonomy": 0.4434969809567097
+      },
+      {
+        "step": 5,
+        "train_Q": 1.4735636420967846,
+        "holdout_Q": 1.4559346776908175,
+        "holonomy": 0.2899437961663148
+      },
+      {
+        "step": 6,
+        "train_Q": 0.6234466719686552,
+        "holdout_Q": 0.6160541439532916,
+        "holonomy": 0.18947059842510536
+      },
+      {
+        "step": 7,
+        "train_Q": 0.2636969241335267,
+        "holdout_Q": 0.2606162090462641,
+        "holonomy": 0.1241953362480843
+      },
+      {
+        "step": 8,
+        "train_Q": 0.11159977399705871,
+        "holdout_Q": 0.11032810069399478,
+        "holonomy": 0.0821053320961807
+      },
+      {
+        "step": 9,
+        "train_Q": 0.047320349289789294,
+        "holdout_Q": 0.0468039911195709,
+        "holonomy": 0.05531980950333989
+      },
+      {
+        "step": 10,
+        "train_Q": 0.020159010586902157,
+        "holdout_Q": 0.019955785864515223,
+        "holonomy": 0.03871314913004249
+      },
+      {
+        "step": 11,
+        "train_Q": 0.008682759091232478,
+        "holdout_Q": 0.0086079177131333,
+        "holonomy": 0.028898823170122073
+      },
+      {
+        "step": 12,
+        "train_Q": 0.0038339382427185105,
+        "holdout_Q": 0.003810789484765976,
+        "holonomy": 0.02350276082540851
+      },
+      {
+        "step": 13,
+        "train_Q": 0.001785292763522759,
+        "holdout_Q": 0.0017823263117721687,
+        "holonomy": 0.020769271434178997
+      },
+      {
+        "step": 14,
+        "train_Q": 0.000919736715692553,
+        "holdout_Q": 0.0009242195683775733,
+        "holonomy": 0.019473784473978153
+      },
+      {
+        "step": 15,
+        "train_Q": 0.0005540386905436313,
+        "holdout_Q": 0.0005609683329709458,
+        "holonomy": 0.01888251007356643
+      },
+      {
+        "step": 16,
+        "train_Q": 0.00039953116871739943,
+        "holdout_Q": 0.00040703922382626947,
+        "holonomy": 0.018615676554871535
+      },
+      {
+        "step": 17,
+        "train_Q": 0.0003342517217882944,
+        "holdout_Q": 0.0003417081741617812,
+        "holonomy": 0.018494337181793816
+      },
+      {
+        "step": 18,
+        "train_Q": 0.00030667115207671126,
+        "holdout_Q": 0.0003139134138154323,
+        "holonomy": 0.018437976753764868
+      },
+      {
+        "step": 19,
+        "train_Q": 0.0002950183607694937,
+        "holdout_Q": 0.000302045074434467,
+        "holonomy": 0.01841095240863728
+      },
+      {
+        "step": 20,
+        "train_Q": 0.0002900950563343631,
+        "holdout_Q": 0.0002969494167904344,
+        "holonomy": 0.018397466999512974
+      },
+      {
+        "step": 21,
+        "train_Q": 0.00028801496019127383,
+        "holdout_Q": 0.0002947436667201823,
+        "holonomy": 0.018390429708222713
+      },
+      {
+        "step": 22,
+        "train_Q": 0.0002871361195673813,
+        "holdout_Q": 0.00029377739475938144,
+        "holonomy": 0.01838658657452497
+      },
+      {
+        "step": 23,
+        "train_Q": 0.00028676480940317405,
+        "holdout_Q": 0.00029334682219609,
+        "holonomy": 0.01838439764286426
+      },
+      {
+        "step": 24,
+        "train_Q": 0.00028660793085868536,
+        "holdout_Q": 0.00029315039555948946,
+        "holonomy": 0.018383105485158695
+      },
+      {
+        "step": 25,
+        "train_Q": 0.0002865416496736212,
+        "holdout_Q": 0.00029305797398198263,
+        "holonomy": 0.018382320793994922
+      }
+    ],
+    "negative_determinant_edges": 0,
+    "scope": "unconstrained O(4) per edge; independent synthetic holdout",
+    "pass": true
+  },
+  "spectrum": {
+    "eigen_action_error": 1.693328228762676e-15,
+    "max_eigenpair_relative_residual": 1.6688846915582138e-14,
+    "orthogonality_error": 2.065585003425e-15,
+    "L_min": 0.5253826870136634,
+    "lower_bound": 0.5206734353262338,
+    "beta": 31.907086502437515,
+    "pass_": true
+  },
+  "roundtrip_spectrum": {
+    "eigen_action_error": 1.693328228762676e-15,
+    "max_eigenpair_relative_residual": 1.6688846915582138e-14,
+    "orthogonality_error": 2.065585003425e-15,
+    "L_min": 0.5253826870136634,
+    "lower_bound": 0.5206734353262338,
+    "beta": 31.907086502437515,
+    "pass_": true
+  },
+  "B_norm": 7.934759480234217,
+  "tensor_energy_error": 1.0870123797313117e-17,
+  "tensor_gauge_error": 8.640851105481004e-16,
+  "rollouts": {
+    "inviscid_0.05": {
+      "method": "cayley",
+      "dt": 0.05,
+      "nu": 0.0,
+      "requested_steps": 2000,
+      "completed_steps": 2000,
+      "blew_up": false,
+      "blowup_step": null,
+      "failure": null,
+      "ieee_inf": false,
+      "nonfinite_kind": null,
+      "max_energy_ratio": 1.0000000000000249,
+      "last_finite_max_energy_ratio": 1.0000000000000249,
+      "first_ratio_gt_1e6": null,
+      "max_relative_energy_drift": 4.196643033083092e-14,
+      "max_step_energy_increase_over_initial": 2.0287320066307622e-15,
+      "final_energy_ratio": 0.9999999999999946,
+      "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+    },
+    "viscous_0.05": {
+      "method": "cayley",
+      "dt": 0.05,
+      "nu": 0.3,
+      "requested_steps": 2000,
+      "completed_steps": 2000,
+      "blew_up": false,
+      "blowup_step": null,
+      "failure": null,
+      "ieee_inf": false,
+      "nonfinite_kind": null,
+      "max_energy_ratio": 1.0,
+      "last_finite_max_energy_ratio": 1.0,
+      "first_ratio_gt_1e6": null,
+      "max_relative_energy_drift": 1.0,
+      "max_step_energy_increase_over_initial": 0.0,
+      "final_energy_ratio": 1.0674773729174218e-15,
+      "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+    },
+    "inviscid_0.005": {
+      "method": "cayley",
+      "dt": 0.005,
+      "nu": 0.0,
+      "requested_steps": 2000,
+      "completed_steps": 2000,
+      "blew_up": false,
+      "blowup_step": null,
+      "failure": null,
+      "ieee_inf": false,
+      "nonfinite_kind": null,
+      "max_energy_ratio": 1.000000000000031,
+      "last_finite_max_energy_ratio": 1.000000000000031,
+      "first_ratio_gt_1e6": null,
+      "max_relative_energy_drift": 3.108624468950438e-14,
+      "max_step_energy_increase_over_initial": 1.775140505801917e-15,
+      "final_energy_ratio": 0.9999999999999972,
+      "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+    },
+    "viscous_0.005": {
+      "method": "cayley",
+      "dt": 0.005,
+      "nu": 0.3,
+      "requested_steps": 2000,
+      "completed_steps": 2000,
+      "blew_up": false,
+      "blowup_step": null,
+      "failure": null,
+      "ieee_inf": false,
+      "nonfinite_kind": null,
+      "max_energy_ratio": 1.0,
+      "last_finite_max_energy_ratio": 1.0,
+      "first_ratio_gt_1e6": null,
+      "max_relative_energy_drift": 0.9992819850106872,
+      "max_step_energy_increase_over_initial": 0.0,
+      "final_energy_ratio": 0.0032826723390305644,
+      "scope": "Finite-step numerical result; pole or threshold is not IEEE infinity or continuous singularity."
+    }
+  },
+  "elapsed_seconds": 13.146802074999869,
+  "scope": "Fresh finite construction using seeded synthetic connection observations; not historical byte seal or real OLMoE training.",
+  "source_hashes_before": {
+    "core/universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "core/original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "core/step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b",
+    "fixtures/LOCAL_CORE_FIXTURE.safetensors": "af28a36b5b2de8f2aa9485229d94ab09407d6aa953343552dc1832ded4f704ef"
+  },
+  "source_hashes_after": {
+    "core/universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+    "core/original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+    "core/step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b",
+    "fixtures/LOCAL_CORE_FIXTURE.safetensors": "af28a36b5b2de8f2aa9485229d94ab09407d6aa953343552dc1832ded4f704ef"
+  }
+}

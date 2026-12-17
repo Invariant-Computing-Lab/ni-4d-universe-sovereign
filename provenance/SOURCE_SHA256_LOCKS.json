@@ -1,0 +1,6 @@
+{
+  "core/universe_4d_pure_core.py": "384b78ff3a1e8afbcf19f8fb0d0441db4203f078306ec56370f2da689f18623d",
+  "core/original/Natura_M2_Weil_45dps_Reconstruction.py": "9519c3e8c9527653295e8dc0d1a6915d90285d38435f49fd973908896b8ce58c",
+  "core/step2_v31_audit.py": "3404d165fd22c8f464ebb4cdd9a89436f33532fc585cd03b01e6f0871106da8b",
+  "fixtures/LOCAL_CORE_FIXTURE.safetensors": "af28a36b5b2de8f2aa9485229d94ab09407d6aa953343552dc1832ded4f704ef"
+}
